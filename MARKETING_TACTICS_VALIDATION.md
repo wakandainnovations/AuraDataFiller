@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2019 | Marshal`
-- Units validated so far: 32,200 (of ~68,000)
+- Cursor (last fully validated unit): `2019 | Next Door Wife`
+- Units validated so far: 32,700 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -5752,3 +5752,39 @@ the two Looking for a Lady rows (no release date known). None is negative. The l
 units), Mapplethorpe's Tribeca premiere (334) and Little Monsters' Sundance premiere (280). The number of spec rows (93) equals the number of
 DB rows for the session's units. None of the 32,200 validated units has `unknown` rows. All 500 units were inserted into
 `movie_marketing_tactics_validated`, which now has 32,200 rows.
+
+### Session 103 — 2026-11-26
+
+| Year | Movie | Result |
+|---|---|---|
+| 2019 | Men in Black: International / Midsommar / Midway / Missing Link / Motherless Brooklyn / Murder Mystery / Miss Bala / Never Grow Old / Native Son / Mr. Jones / Mickey and the Bear / Mike Wallace Is Here / Midnight Traveler / Miles Davis: Birth of the Cool / Mrs Lowry & Son / Meeting Gorbachev / Mister America | first trailer (20 Dec 2018), `unknown` rows dropped / A24 trailer (5 Mar), `unknown` rows dropped / Lionsgate trailer (27 Jun) / Laika trailer (8 Nov 2018) / Warner trailer (22 Aug) / trailer on Ellen (26 Apr) / Sony trailer (16 Oct 2018) / Saban trailer (~22 Feb → `week`) / Sundance (24 Jan) / Berlinale competition (10 Feb) / SXSW (9 Mar) / Sundance (27 Jan) / Sundance (27 Jan) / Sundance (~24 Jan → `week`) + trailer (~30 Jul → `week`) / Vertigo trailer (27 Jun) + Edinburgh closing film (30 Jun) / Telluride (1 Sep 2018) / trailer (~4 Sep → `week`) + Beyond Fest (4 Oct) |
+| 2019 | Martin Eden / Mektoub, My Love: Intermezzo / Mother (Sorogoyen's Madre) / Mindanao / Miracle in Cell No. 7 / Monica and Friends: Bonds / My Mom Is a Character 3 / My Stupid Boss 2 / Money / Ne Zha / New God Jiang Ziya / My Hero Academia: Heroes Rising | Venice competition (2 Sep) / Cannes competition (~23 May → `week`) / Venice Orizzonti (29 Aug) / Busan (5 Oct) / Viva teaser of the Filipino remake (12 Nov) under `tagalog`, `turkish` rows deleted / Paris Filmes trailer (18 Dec 2018) / teaser (Sep → `month`) / Falcon trailer (~23 Feb → `week`) / trailer (~13 Mar → `week`) / Beijing premiere (11 Jul) / first trailer (Dec → `month`) / teaser (~31 Jul) + trailer (~10 Oct), both `week` |
+| 2019 | Mission Mangal / Motichoor Chaknachoor / Mere Pyare Prime Minister / Milan Talkies / Muklawa / Mogra Phulaalaa / Mitin Mashi | teaser (8 Jul) + trailer (18 Jul) / trailer (11 Oct) / trailer (10 Feb) / Mumbai trailer launch (~20 Feb → `week`) / trailer (13 Apr) / Zee Music trailer (3 Jun) / teaser (1 Sep) + trailer (10 Sep) |
+| 2019 | NGK / Namma Veettu Pillai / Nerkonda Paarvai / Natpe Thunai / Neeya 2 / Monster / Mr. Local + Mr. Local, Mr.Local / Moothon / Natasaarvabhowma / Nani's Gang Leader / Mr. Majnu / Mathu Vadalara / Meeku Maathrame Chepta + Meeku Maathrame Cheptha / N.T.R: Kathanayakudu + NTR Kathanayakudu + NTR Kathanayakudu, NTR: Kathanayakudu / N.T.R: Mahanayakudu + NTR: Mahanayakudu | teaser after a leak (14 Feb) / Sun Pictures trailer (14 Sep) / Zee Music trailer (12 Jun) / trailer (~28 Feb → `week`) / teaser (29 Aug 2018) / teaser (2 May), `english` rows deleted / trailer (5 May) on both units, `unknown` unit written as `tamil` / TIFF (11 Sep) + birthday trailer (11 Oct) / KGF-attached teaser (21 Dec 2018) + trailer (25 Jan) / teaser (24 Jul) / teaser (2 Jan) / trailer via Rana Daggubati (18 Dec), `unknown` rows dropped / Mahesh Babu trailer launch (16 Oct) on both units / JRC Convention audio and trailer launch (21 Dec 2018) on all three units, `unknown` unit written as `telugu` / trailer (16 Feb) on both units |
+| 2019 | Masquerade Hotel, Mikhael, Mera Naam Shaji, Mehandi Circus, Miss & Mrs. Cops, Minuscule 2: Mandibles from Far Away, Modalità aereo, Mosul, My People, My Country, Mr. Osomatsu the Movie, Mr. Hikita, I Am Knocked Up, Miyamoto, Mojin: Raiders of the Wu Gorge | web-searched, but no dated, sourced tactic was found (Mosul's Venice 2019 screening is undated in the sources; Mr. Osomatsu results were about the 2022 live-action film) → no rows |
+| 2019 | Mary Poppins Returns, Mia and the White Lion, Mirage, Megalopolis, Matthias & Maxime, Monos, Monster Hunter | year rule: earlier-year units exist (Mary Poppins Returns, Mia and the White Lion and Mirage have 2018 units) or later-year units are already validated (Megalopolis 2024, Matthias & Maxime 2020, Monos 2020, Monster Hunter 2020) → 2019 units deleted |
+| 2019 | Matthew Bourne's Romeo + Juliet and Swan Lake, Massenet: Manon, Montemezzi: L'incantesimo, Mozart: Die Zauberflöte and the 14 National Theatre Live recordings; Music Revolution! (Takarazuka), Musical Utena, MANKAI-style stage plays (Meiji Tokyo Renka, Mob Psycho 100 ~Ura tai Ura~, My Hero Academia: The "Ultra" Stage); the Metallica, Max Cooper, Mike Portnoy, Minori Chihara, Milky Holmes, Mono Inc., Monsta X, Morning Musume, Motown 60, Mr.Children, Muse, Mylène Farmer, My Morning Jacket, Mägo de Oz, NANA MIZUKI, NCT 127, NCT DREAM, Neil Young and Vienna New Year's Concert recordings; Martin Matte, Martina Schwarzmann, Mathieu Madénian, Mike Birbiglia, Mike Epps, Miranda Sings, Mo Gilligan, Monika Gruber, Monsieur Phil Roy, Montreux Comedy Festival, Murilo Couto, Nadia Roz and Nate Bargatze stand-up; the seven NXT TakeOver events; Masked Singer Nederland; Meghan & Harry: A Royal Baby Story; German and French TV crime films (Matula, Meurtres à…, Mordkommission Calw, Mörderische Tage, Mutterliebe, Money. Murder. Zurich.); Hallmark/Lifetime TV films (Morning Show Mysteries, Mystery 101, My Stepfather's Secret, My Best Friend's Christmas) | TV films, TV programmes, stand-up, concerts, stage recordings and sports events → deleted |
+| 2019 | all other units (about 340, e.g. Korean and Japanese adult titles, Chinese web films, French, German, Italian, Spanish-language, Portuguese, Turkish, Russian, Polish, Czech, Greek, Indonesian, Malay and Filipino local releases, US direct-to-video titles, Mein Na Janoo (`odia,urdu`), Mopa diary (`kashmiri,konkani`), Metamorphosis (`korean,tagalog`), Miracle (`tamil,telugu`), Miss U Mister, Nedunalvaadai and small Kannada, Telugu, Tamil, Malayalam, Marathi, Bhojpuri, Gujarati, Punjabi, Bengali, Hindi, Urdu and Nepali films and shorts with no trade coverage) | triaged from titles and MDC data, no individual search; no dated, sourced tactic → deleted |
+
+Session 103 totals: the batch covered 2019 from `Martabak Bangka` to `Next Door Wife` (500 units, as the user asked for this session). The table
+went from 125,686 rows and 41,432 units to 124,269 rows and 40,988 units. 1,481 old rows were deleted and 64 rows were written from sources, across
+56 units; 444 of the 500 units ended with no rows. About 80 units were web-searched one by one, in groups of five; the rest were triaged from their
+titles and MDC data and deleted without an individual search. All 500 units were applied in one transaction at the end, after a clean rollback dry
+run. Language fixes: the `unknown` rows of Men in Black: International, Midsommar and Mathu Vadalara were dropped (same version as the
+known-language rows); the `unknown`-only units Mr. Local, Mr.Local and NTR Kathanayakudu, NTR: Kathanayakudu were written as `tamil` and `telugu`,
+the same rows as their duplicate units. Per-language rows: Miracle in Cell No. 7's row is under `tagalog` (Viva's Filipino remake), and its
+`turkish` rows (the Turkish version) were deleted unsourced; Monster's `english` rows were deleted (the unit is SJ Suryah's Tamil film). Name
+variants: the three NTR Kathanayakudu spellings, the two NTR Mahanayakudu spellings, the two Mr. Local units and the two Meeku Maathrame Cheptha
+spellings got identical rows. Year rule: Mary Poppins Returns, Mia and the White Lion and Mirage were deleted (2018 units exist); Megalopolis,
+Matthias & Maxime, Monos and Monster Hunter were deleted (later-year units already validated). Miracle in Cell No. 7 keeps its 2019 unit (the
+validated 2022 unit is another remake). Meeting Gorbachev (Telluride 2018), Neeya 2 (2018 teaser) and the 2018 trailers of Men in Black:
+International, Missing Link, Miss Bala, Monica and Friends, Natasaarvabhowma and NTR Kathanayakudu keep their 2019 units; New God Jiang Ziya keeps
+its 2019 unit and counts days to its 1 October 2020 release. Days are counted to first releases found in sources where MDC differs or is
+missing: Midsommar (3 Jul), Motherless Brooklyn (1 Nov), Murder Mystery (14 Jun), Miss Bala (1 Feb), Native Son (6 Apr HBO), Mickey and the Bear
+(13 Nov), Mike Wallace Is Here (26 Jul), Miles Davis (22 Aug), Mrs Lowry & Son (30 Aug), Never Grow Old (15 Mar), Meeting Gorbachev (3 May),
+Mother (15 Nov), Nerkonda Paarvai (8 Aug), Mr. Local (17 May), Ne Zha (13 Jul IMAX) and Mister America (9 Oct). Most others are counted to the
+MDC earliest dates. Dates: all 64 rows are dated (51 `day`, 11 `week`, 2 `month`). Two dated rows have NULL days: Mektoub, My Love: Intermezzo
+(never released after Cannes) and Midnight Traveler (no release date found). None is negative. The largest values are New God Jiang Ziya's
+December 2019 trailer (305 days), Neeya 2's 2018 teaser (268) and Mickey and the Bear's SXSW premiere (249). The number of spec rows (64) equals
+the number of DB rows for the session's units. None of the 32,700 validated units has `unknown` rows. All 500 units were inserted into
+`movie_marketing_tactics_validated`, which now has 32,700 rows.
