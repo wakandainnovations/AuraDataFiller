@@ -19,6 +19,7 @@ import com.lit.fire.flame.moviedetails.MovieDetailsService;
 import com.lit.fire.flame.releaseevent.ReleaseEventService;
 import com.lit.fire.flame.tamilcsv.TamilCsvImportService;
 import com.lit.fire.flame.runtimebudget.RuntimeBudgetCrawlerService;
+import com.lit.fire.flame.weekly.WeeklyReleaseService;
 import com.lit.fire.flame.youtube.YoutubeEnrichmentService;
 
 public class App {
@@ -204,6 +205,11 @@ public class App {
             // India (Hindi films; page crawl is resumable) and then English Wikipedia (any language),
             // recording each value's source and scope in india_screens_source. Safe to re-run.
             new com.lit.fire.flame.indiamovies.IndiaScreensFillService().runOnce();
+        } else if ("--weekly-releases-once".equals(args[0])) {
+            // Add last week's new platform releases to movies_data_collection and save their
+            // Whistle rating (rating_10) and buzz around release, then exit. Run every Tuesday by
+            // AuraService. An optional YYYY-MM-DD runs it as if on that date (re-run/back-fill).
+            new WeeklyReleaseService().runOnce(args.length >= 2 ? args[1] : null);
         } else if ("--actor-filmography".equals(args[0])) {
             if (args.length < 2) {
                 System.err.println("--actor-filmography requires an actor name.");
@@ -339,5 +345,6 @@ public class App {
         System.err.println("  java -jar AuraDataFiller.jar --music-composers-fill-once             # fill actors_data_collection.music_composers (all TMDB music credits) for TMDB-tagged films, resumable, then exit");
         System.err.println("  java -jar AuraDataFiller.jar --india-movie-count-fill-once            # recompute lead_actor_1..5/director/music_director _movie_count (films released before each movie) in india_movies_data_collection, then exit");
         System.err.println("  java -jar AuraDataFiller.jar --india-screens-fill-once               # fill empty number_of_screens in india_movies_data_collection from Box Office India (Hindi), then Wikipedia; sources in india_screens_source, then exit");
+        System.err.println("  java -jar AuraDataFiller.jar --weekly-releases-once [YYYY-MM-DD]     # add last week's new releases + Whistle rating/buzz, then exit");
     }
 }
