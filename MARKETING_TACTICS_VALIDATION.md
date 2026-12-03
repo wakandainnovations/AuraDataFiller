@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2019 | The Royal Tutor Movie`
-- Units validated so far: 34,700 (of ~68,000)
+- Cursor (last fully validated unit): `2019 | Você não sabe`
+- Units validated so far: 35,200 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -5934,3 +5934,36 @@ dates. Dates: all 95 rows are dated (76 `day`, 16 `week`, 3 `month`). One row is
 Screening (−7, a week after the Korean release). The largest values are The Public's Santa Barbara screening (429 days), Thadam's January 2018 teaser
 (411) and The Load's Directors' Fortnight premiere (313). The number of spec rows (95) equals the number of DB rows for the session's units. None of
 the 34,700 validated units has `unknown` rows. All 500 units were inserted into `movie_marketing_tactics_validated`, which now has 34,700 rows.
+
+### Session 108 — 2026-12-04
+
+| Year | Movie | Result |
+|---|---|---|
+| 2019 | Toy Story 4 / Us / The Secret Life of Pets 2 / Triple Frontier / Tolkien / UglyDolls / The Upside / The Sun Is Also a Star / The Silence / Unplanned / Togo | Forky teaser (12 Nov 2018), `unknown` rows dropped / Christmas Day trailer (25 Dec 2018) + SXSW opening night (8 Mar), `unknown` rows dropped / Max teaser (7 Nov 2018), `unknown` rows dropped / Sunday Night Football trailer (9 Dec 2018) / first trailer (12 Feb) / first trailer (8 Nov 2018) / TIFF (8 Sep 2017) + trailer (4 Oct 2018) / first trailer (6 Feb) / Netflix trailer (29 Mar) / trailer (31 Jan) / Disney+ trailer (4 Dec) |
+| 2019 | Uncut Gems / The Two Popes / Velvet Buzzsaw / True History of the Kelly Gang / The Song of Names / The Souvenir / Them That Follow / The Tomorrow Man / Top End Wedding / Troop Zero / Toni Morrison: The Pieces I Am / The Vast of Night / The Third Wife / Too Late to Die Young / The Wedding Guest / Vita & Virginia / The Standoff at Sparrow Creek / To Dust / Untogether / VFW / The Wretched | Telluride (~30 Aug → `week`) / Telluride (31 Aug) / Sundance (27 Jan) / TIFF (11 Sep) / TIFF (8 Sep) / Sundance (27 Jan) / Sundance (27 Jan) / Sundance (30 Jan) / Sundance (30 Jan) / Sundance closing night (1 Feb, no release found → NULL days) / Sundance (~27 Jan → `week`, NULL days) / Slamdance (26 Jan) / TIFF (7 Sep 2018) / Locarno (2 Aug 2018) / TIFF (Sep 2018 → `month`) / TIFF (11 Sep 2018) / TIFF Midnight Madness (12 Sep 2018) / Tribeca (22 Apr 2018) / Tribeca (23 Apr 2018) / Fantastic Fest (21 Sep, NULL days) / Fantasia (19 Jul), counted to the 1 May 2020 release |
+| 2019 | The Traitor / The Truth / The Whistlers / The Wild Goose Lake / The Specials / Vivarium / Vitalina Varela / The Swallows of Kabul / Tlamess / Tora-san, Wish You Were Here | Cannes (23 May, same day as Italian release → 0 days) / Venice opener (28 Aug) / Cannes (18 May) / Cannes (18 May) / Cannes Last Screening (25 May) / Critics' Week (18 May, NULL days) / Locarno (14 Aug) / Un Certain Regard (May → `month`) / Directors' Fortnight (22 May) / Tokyo IFF opener (28 Oct) |
+| 2019 | Uri: The Surgical Strike / Total Dhamaal / The Sky Is Pink / The Zoya Factor / The Tashkent Files / Ujda Chaman / Viswasam / Vinaya Vidheya Rama / Virus / Uyare / Unda / Uriyadi 2 / Vennila Kabaddi Kuzhu 2 | teaser (28 Sep 2018) + trailer (5 Dec 2018) / Mumbai trailer launch (21 Jan) / TIFF Gala (13 Sep) / teaser (25 Aug) + trailer launch (29 Aug) / trailer (25 Mar) / trailer (30 Sep) / trailer (30 Dec 2018) / pre-release event where Chiranjeevi unveiled the trailer (27 Dec 2018) / trailer (26 Apr) / trailer (17 Apr) / teaser (~17 May → `week`) + trailer (5 Jun) / audio launch with teaser (23 Mar) / teaser (~27 Jun → `week`) |
+| 2019 | Violet Evergarden: Eternity and the Auto Memory Doll / Tokyo Ghoul 'S' / Utano Princesama Maji LOVE Kingdom / Ultraman R/B The Movie / This Earth of Mankind / Tune in for Love / Upin & Ipin: The Lone Gibbon Kris / Union of Salvation | AnimagiC premiere (3 Aug) + trailer (13 Aug) / trailer (10 Apr) / first trailer (20 Dec 2018) / first trailer (21 Dec 2018) / Jakarta trailer launch (4 Jul) / first trailer (16 Jul) / first trailer (6 Sep 2018) / first trailer (~19 Dec 2018 → `week`) |
+| 2019 | The Wandering Earth, Venky Mama, Vijay Superum Pournamiyum, Thrissur Pooram, Vikruthi, The Wolf's Call, Trouble, The Sacred Riana: Beginning, Valhalla, Touken Ranbu: The Movie, Thunderbolt Fantasy, Tito and the Birds | web-searched, but no dated, sourced tactic was found (The Wandering Earth's first-trailer date conflicts between October and December 2018; Touken Ranbu's teaser and trailer dates conflict with their weekday descriptions; Tito and the Birds' Annecy 2018 premiere date wasn't found) → no rows |
+| 2019 | Transit / Vice / The Summers of IT: Chapter Two / TV specials and documentaries (The Twilight Zone: A 60th Anniversary Celebration, The Wonderful World of Disney: Magical Holiday Celebration, The West Memphis Three, Uncovered, UFOs: Dangerous Encounters Exposed, USS Indianapolis: The Final Chapter) | year rule or wrong unit: Petzold's Transit and McKay's Vice have 2018 units; The Summers of IT rows were about It Chapter Two; the rest are TV programmes → deleted |
+| 2019 | UFC 238, 239, 242, Fight Night 163 and UFC on ESPN 1, 2, 3, 7 events; Twice (two units), TrySail, Tsubaki Factory, UCHIDA MAAYA, Tino Martin, Toppers, Trettmann, Tri Yann, Ultra Vomit (two units), Vanessa Paradis, Vasco (two units), Thomas Dutronc, Toto and The Tabernacle Choir concert films; Touken Ranbu musicals and stage plays (four units), Turandot, Twelfth Night, The Tale of Tsar Saltan stage recordings; Tim Vine, Tom Stade, Torsten Sträter, Urban Priol, Thiago Ventura, Trixie Mattel (two units), Vice Ganda stand-up; Thomas & Friends (four units), Vampirina, The Wiggles, The Swan Princess and other TV/direct-to-video specials; The Wrong Boy Next Door, The Wrong Stepmother, The Wrong Tutor, Two Turtle Doves, Valentine in the Vineyard, Victoria Gotti, Todesengel, Todesfrist, Totenfieber, Träume, Unterm Birnbaum, Verliebt in Valerie and other TV films; adult titles | sports events, concerts, stage recordings, stand-up, TV specials and TV films → deleted |
+| 2019 | all other units (about 340, e.g. Chinese, Korean, Japanese, Thai, Vietnamese, Russian, Turkish, Spanish-language, Italian, French, German, Dutch, Portuguese, Brazilian, Indonesian, Filipino, Burmese and Arabic local releases, US direct-to-video titles, Thipparaa Meesam (`kannada,telugu`), Unforgettable (`english,tagalog`), Vengeance (`english,spanish`), Veergati (`english,marathi`), Vicky Velingkar (`hindi,marathi`), The Witness (`english,japanese`), and small Tamil, Telugu, Malayalam, Kannada, Marathi, Bengali, Punjabi, Gujarati, Bhojpuri, Urdu, Nepali and Hindi films with no trade coverage) | triaged from titles and MDC data, no individual search; no dated, sourced tactic → deleted |
+
+Session 108 totals: the batch covered 2019 from `The Ruthless Detective 2` to `Você não sabe` (500 units). The table went from 118,854 rows and 39,296 units to
+117,521 rows and 38,859 units. 1,402 old rows were deleted and 69 rows were written from sources, across 63 units; 437 of the 500 units ended
+with no rows. About 110 units were web-searched one by one, in groups of five; the rest were triaged from their titles and MDC data and deleted
+without an individual search. All 500 units were applied in one transaction at the end, after a clean rollback dry run. Language fixes: the
+`unknown` rows of Toy Story 4, Us and The Secret Life of Pets 2 were dropped (same version as the known-language rows); Transit's `unknown`-only unit
+was deleted under the year rule. Per-language rows: none of the Indian titles had a separately sourced dub launch, so each keeps rows under its
+original language only. Year rule: Transit and Vice were deleted (2018 units exist); the 2017 TIFF premiere of The Upside and the 2018 trailers,
+teasers and festival premieres of Toy Story 4, Us, The Secret Life of Pets 2, Triple Frontier, UglyDolls, Uri, Viswasam, Vinaya Vidheya Rama,
+Utano Princesama, Ultraman R/B, Upin & Ipin, Union of Salvation, The Third Wife, Too Late to Die Young, The Wedding Guest, Vita & Virginia, The
+Standoff at Sparrow Creek, To Dust and Untogether keep their 2019 units; The Wretched (Fantasia 2019) keeps its 2019 unit and counts days to its
+1 May 2020 release. Four festival rows have NULL days because no first release is known: Troop Zero (Sundance closing night; its MDC date is the
+festival), Toni Morrison: The Pieces I Am (Sundance), VFW (Fantastic Fest; its MDC date is the festival) and Vivarium (Cannes Critics' Week).
+Days are counted to first releases found in sources where MDC differs or is missing, e.g. Uncut Gems (13 December), Upin & Ipin (21 March
+Malaysia) and The Wretched (1 May 2020). Most others are counted to the MDC earliest dates. Dates: all 69 rows are dated (62 `day`, 5 `week`,
+2 `month`); none is negative (The Traitor's Cannes premiere is 0, the day of its Italian release). The largest values are The Upside's TIFF 2017
+premiere (489 days), Union of Salvation's December 2018 trailer (372) and To Dust's Tribeca premiere (292). The number of spec rows (69) equals the
+number of DB rows for the session's units. None of the 35,200 validated units has `unknown` rows. All 500 units were inserted into
+`movie_marketing_tactics_validated`, which now has 35,200 rows.
