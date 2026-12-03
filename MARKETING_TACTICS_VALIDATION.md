@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2019 | Você não sabe`
-- Units validated so far: 35,200 (of ~68,000)
+- Cursor (last fully validated unit): `2019 | 囧探双雄`
+- Units validated so far: 35,700 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -5967,3 +5967,34 @@ Malaysia) and The Wretched (1 May 2020). Most others are counted to the MDC earl
 premiere (489 days), Union of Salvation's December 2018 trailer (372) and To Dust's Tribeca premiere (292). The number of spec rows (69) equals the
 number of DB rows for the session's units. None of the 35,200 validated units has `unknown` rows. All 500 units were inserted into
 `movie_marketing_tactics_validated`, which now has 35,200 rows.
+
+### Session 109 — 2026-12-04
+
+| Year | Movie | Result |
+|---|---|---|
+| 2019 | Zombieland: Double Tap / Yesterday / What Men Want / Where'd You Go, Bernadette / Wonder Park / Wine Country / Zeroville | first trailer (25 Jul) / first trailer (12 Feb) + Tribeca closing gala (4 May), `chinese` and `unknown` rows dropped / first trailer (14 Aug 2018) / first trailer (18 Dec 2018) / first teaser (9 Jul 2018), `unknown` rows dropped / Netflix trailer (11 Apr) / trailer (~15 Aug → `week`) |
+| 2019 | Waves / Wild Rose / Waiting for the Barbarians / While at War / Western Stars / Wounds / Young Ahmed / Where's My Roy Cohn? / We Are Little Zombies / Wet Season / You Don't Nomi / Woodstock / We Have Always Lived in the Castle / When Hitler Stole Pink Rabbit | Telluride (30 Aug) / TIFF (8 Sep 2018) / Venice (6 Sep), counted to the 7 Aug 2020 US release / TIFF (6 Sep) / TIFF (12 Sep) / Sundance (26 Jan), counted to the Hulu release / Cannes (20 May) / Sundance (Jan → `month`) / Sundance (27 Jan) / TIFF Platform (8 Sep) / Tribeca Midnight (27 Apr, no release found → NULL days) / Tribeca (28 Apr) / LA Film Festival (22 Sep 2018) / Berlin Zoo Palast premiere (8 Dec) |
+| 2019 | War / Why Cheat India / Yatra / Yajamana / Watchman / Ye Re Ye Re Paisa 2 | teaser (15 Jul) + trailer (27 Aug), `hindi` only / trailer (12 Dec 2018) / trailer (7 Jan) / trailer (10 Feb) / teaser (5 Nov 2018) / trailer (~29 Jul → `week`) |
+| 2019 | Weathering with You / In This Corner (and Other Corners) of the World / White Snake / Warkop DKI Reborn | first teaser (9 Apr), `unknown` rows dropped / teaser (~29 Mar → `week`) + trailer (8 Oct) / poster and trailer (~5 Nov 2018 → `week`) / first trailer (14 Aug) |
+| 2019 | iSmart Shankar, Wedding Agreement, Yowis Ben 2, Voter | web-searched, but no dated, sourced tactic was found (iSmart Shankar's only dated trailer listing is a streaming-catalogue date) → no rows |
+| 2019 | Zoe / What We Do in the Shadows | year rule or wrong unit: Zoe has a 2018 unit; What We Do in the Shadows 2019 is the TV series → deleted |
+| 2019 | WWE pay-per-views and specials (21 units); Westlife, Whitesnake, Within Temptation, Wagakki Band, Wake Up, Girls!, ZOMBIE LAND SAGA LIVE, amazarashi (two units), ayumi hamasaki, miwa and other Japanese concert films, Machina Vremeni, Alla Pugacheva and other Russian concerts, Mayday and Lu Guang-Zhong concerts; Wanda Sykes, Whindersson Nunes (two units), Zoe Lyons, Wouter Deprez, Yonatan Barak and other stand-up; the Wise Children stage recording; When Calls the Heart (six units), Wolfsland (two units), Wiener Blut, Zielfahnder, Winterlicht and other TV films; МУЛЬТ в кино (13 units) and Квартирник НТВ (four units) TV and cinema magazine programmes; Wonder Woman: Bloodlines and other direct-to-video titles; Korean and Japanese adult titles | sports events, concerts, stand-up, stage recordings, TV films and programmes, compilation reels and adult titles → deleted |
+| 2019 | all other units (about 380, e.g. Chinese, Korean, Japanese, Thai, Vietnamese, Russian, Greek, Turkish, Arabic, Hebrew, Georgian, Spanish-language, Italian, French, German, Dutch, Danish, Czech, Portuguese, Indonesian, Malay and Filipino local releases, US direct-to-video titles, Wanted (`arabic,chinese,english,french`), When the Moon Was Full (`odia,persian,urdu`), Zindagi Tamasha (`odia,punjabi,urdu`), Zayana (`arabic,malayalam`), and small Tamil, Telugu, Malayalam, Kannada, Marathi, Bengali, Punjabi, Gujarati, Urdu, Nepali, Assamese and Hindi films with no trade coverage) | triaged from titles and MDC data, no individual search; no dated, sourced tactic → deleted |
+
+Session 109 totals: the batch covered 2019 from `Vogels` to `囧探双雄` (500 units). The table went from 117,521 rows and 38,859 units to
+116,375 rows and 38,390 units. 1,180 old rows were deleted and 34 rows were written from sources, across 31 units; 469 of the 500 units ended
+with no rows. This batch was mostly WWE events, concerts, TV films, Russian and Arabic programmes and small local releases, so about 55 units were
+web-searched one by one, in groups of five; the rest were triaged from their titles and MDC data and deleted without an individual search. All
+500 units were applied in one transaction at the end, after a clean rollback dry run. Language fixes: the `unknown` rows of Weathering with You,
+Yesterday and Wonder Park were dropped (same version as the known-language rows), and Yesterday's `chinese` rows were deleted (no Chinese-release
+tactic was sourced). Per-language rows: War was also released in Tamil and Telugu, but no dub launch was sourced, so its rows stay under `hindi`
+only. Year rule: Zoe 2019 was deleted (2018 unit exists); Waiting for the Barbarians keeps its 2019 unit for the Venice 2019 premiere (its 2020
+unit was validated empty) and counts days to the 7 August 2020 US release; the 2018 teasers, trailers and festival premieres of What Men Want,
+Where'd You Go, Bernadette, Wonder Park, Why Cheat India, Watchman, White Snake, Wild Rose and We Have Always Lived in the Castle keep their 2019
+units. One festival row has NULL days because no first release is known: You Don't Nomi (Tribeca 2019). Days are counted to first releases found
+in sources where MDC differs or is missing, e.g. Western Stars (25 October), Wounds (18 October Hulu), Woodstock (24 May), Where's My Roy Cohn?
+(20 September), We Are Little Zombies (19 June) and In This Corner (and Other Corners) of the World (20 December). Most others are counted to the MDC
+earliest dates. Dates: all 34 rows are dated (29 `day`, 4 `week`, 1 `month`); none is negative. The largest values are Waiting for the Barbarians'
+Venice premiere (336 days), In This Corner (and Other Corners) of the World's March teaser (266) and Wounds' Sundance premiere (265). The number of
+spec rows (34) equals the number of DB rows for the session's units. None of the 35,700 validated units has `unknown` rows. All 500 units were
+inserted into `movie_marketing_tactics_validated`, which now has 35,700 rows.
