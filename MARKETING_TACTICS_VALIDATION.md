@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2018 | Balaa`
-- Units validated so far: 36,700 (of ~68,000)
+- Cursor (last fully validated unit): `2018 | Duan You Goes Out`
+- Units validated so far: 37,700 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -6067,3 +6067,77 @@ are counted to the MDC earliest dates. Dates: all 82 rows are dated (75 `day`, 7
 Anna and the Apocalypse's Fantastic Fest premiere (434 days), Alpha's first trailer (394) and After My Death's Busan premiere (329).
 The number of spec rows (82) equals the number of DB rows for the session's units. None of the 36,700 validated units has `unknown`
 rows. All 500 units were inserted into `movie_marketing_tactics_validated`, which now has 36,700 rows.
+
+### Session 112 — 2026-12-04
+
+| Year | Movie | Result |
+|---|---|---|
+| 2018 | Black Panther / Bohemian Rhapsody / Bumblebee / Bird Box / Beautiful Boy / Boy Erased / Book Club / Can You Ever Forgive Me? / Chappaquiddick / Bel Canto / Beirut / Breaking In / Billionaire Boys Club / Benji / Batman: Gotham by Gaslight | teaser (9 Jun 2017) / teaser (15 May) / teaser (5 Jun) / trailer (24 Oct) / teaser (~18 May → `week`) / trailer (17 Jul) + Telluride (1 Sep) / trailer (~4 Mar → `week`) / trailer (~17 Mar → `week`) + Telluride (1 Sep) / TIFF (10 Sep 2017) + trailer (20 Dec 2017) / trailer (8 Aug) / trailer (12 Jan) + Sundance (22 Jan) / trailer (11 Jan) / trailer (~20 Jun → `week`) / teaser (4 Feb) + trailer (~12 Feb → `week`) / trailer (10 Nov 2017) + 'DC in D.C.' world premiere (12 Jan); `unknown` rows of Black Panther, Bohemian Rhapsody and Ben Is Back dropped |
+| 2018 | BlacKkKlansman / Blockers / Blindspotting / Blaze / Black '47 / Ben Is Back / Bodied / Cam / Capernaum / Burning / Border / Birds of Passage / Carmen & Lola / Becoming Astrid / Bulbul Can Sing / Bhonsle | Cannes (14 May) / SXSW (10 Mar) / Sundance opening night (18 Jan) / Sundance (21 Jan) / Berlinale (16 Feb) / TIFF (8 Sep) / TIFF Midnight Madness (7 Sep 2017) / Fantasia (18 Jul) / Cannes (17 May) / Cannes (16 May) / Cannes Un Certain Regard (10 May), `bhojpuri` rows deleted / Directors' Fortnight opener (9 May) / Directors' Fortnight (15 May) / Berlinale Special Gala (21 Feb) / TIFF (10 Sep, NULL days), `hindi` rows deleted / Busan (5 Oct, NULL days) |
+| 2018 | Bharat Ane Nenu (+ Bharath Ane Nenu, + "Bharath Ane Nenu, Bharat Ane Nenu" `unknown` → `telugu`) / Bhaagamathie / Chalo / Chi La Sow (+ Chi La Sow?) / C/o Kancharapalem / Chal Mohan Ranga / Brand Babu / Bhairava Geetha / Batti Gul Meter Chalu / Bhavesh Joshi Superhero / Blackmail / Bhaiaji Superhit (+ Bhaiaji Superhitt) / Chekka Chivantha Vaanam / Carbon / Carry On Jatta 2 (+ Carry on Jatta 2) / Banjara - The Truck Driver (+ Banjara: The Truck Driver) / Byomkesh Gotro | 'The Vision of Bharat' teaser (6 Mar) / trailer (8 Jan), `tamil` rows deleted / teaser (18 Nov 2017) / trailer (28 Jul) / NYIFF (~10 May → `week`) + trailer (15 Aug), `unknown` rows dropped / teaser (14 Feb) + trailer (13 Mar) / trailer (26 Jul) / trailer (1 Sep), `kannada` only, `telugu` rows deleted / trailer (10 Aug) / trailer (~2 May → `week`) / teaser (14 Feb) + trailer (22 Feb) / trailer (21 Sep) / trailer (25 Aug) / trailer (24 Dec 2017) / trailer (~3 May → `week`) / Chandigarh trailer launch (30 Oct) / trailer (22 Sep) |
+| 2018 | Believer / Batman Ninja / Case Closed: Zero the Enforcer / Bleach / Bungo Stray Dogs: Dead Apple / Chihayafuru: Part III / BuyBust / Cake | trailer (April → `month`), `english` rows deleted / NYCC panel (~6 Oct 2017 → `week`) + first trailers (1 Dec 2017) / teaser (3 Dec 2017) + trailer (28 Feb) / teaser (~7 Jul 2017 → `week`) + teaser trailer (20 Feb) / teaser (19 Jun 2017) + trailer (1 Nov 2017) / 'Musubi' teaser (~20 Oct 2017 → `week`) / trailer (23 Jan) + NYAFF (29 Jun) / teaser (22 Dec 2017) + trailer (15 Feb), `odia` rows deleted |
+| 2018 | Be with You (two units), Brother of the Year, Café Funiculi Funicula, Chhakka Panja 3, Bluff Master, Bhaskar Oru Rascal, Billa Pandi, Bhayanakam, Chanakyathanthram (+ Chanakyatanthram), Bhaijaan Elo Re, Bisbee '17 | web-searched, but no dated, sourced tactic was found (trailers known only from undated pages, premieres without a day) → no rows |
+| 2018 | Battle of the Sexes, Beyond the Clouds, Bioscopewala, Bhoomi, Captain Fantastic | year rule: earlier-year units exist (2017; Captain Fantastic 2016) → deleted |
+| 2018 | Barry: Season 1, Chilling Adventures of Sabrina, Bigg Boss, Cardcaptor Sakura: Clear Card, Black Mirror: Bandersnatch | TV series, seasons and an interactive TV episode → deleted |
+| 2018 | all other units (about 400, e.g. concert films, stand-up and stage recordings, TV films and programmes, adult titles, and small Bhojpuri, Hindi, Bengali, Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Pakistani, Bangladeshi, Turkish, Indonesian, Filipino, Chinese, Korean, Japanese and European releases with no trade coverage, including Braven, Charming, Belleville Cop, Boonie Bears: The Big Shrink, Cats, Bidai Byomkesh) | triaged from titles and MDC data, no individual search → deleted |
+
+Session 112 totals: the batch covered 2018 from `Balam Ji I Love You` to `Chirkut Chandan Ki Anokhi Prem Kahani` (500 units). The table
+went from 113,764 rows and 37,496 units to 112,308 rows and 37,058 units. 1,533 old rows were deleted and 77 rows were written from
+sources, across 62 units; 438 of the 500 units ended with no rows. About 100 units were web-searched one by one, in groups of five; the
+rest were triaged from their titles and MDC data and deleted without an individual search. All 500 units were applied in one transaction
+at the end, after a clean rollback dry run. Language fixes: the `unknown` rows of Black Panther, Bohemian Rhapsody, Ben Is Back and
+C/o Kancharapalem were dropped (same version as the known-language rows); the `unknown` name-variant unit "Bharath Ane Nenu, Bharat Ane
+Nenu" was written under `telugu`; Be With You's `unknown` unit ended empty; Believer's `english`, Bhaagamathie's `tamil`, Bhairava
+Geetha's `telugu`, Border's `bhojpuri`, Bulbul Can Sing's `hindi` and Cake's `odia` rows were deleted (no tactic was sourced for those
+languages). Name variants: Bharath Ane Nenu (two units), Chi La Sow?, Bhaiaji Superhitt, Carry on Jatta 2 and Banjara: The Truck Driver
+get the same rows as their main units. Year rule: Battle of the Sexes, Beyond the Clouds, Bioscopewala, Bhoomi and Captain Fantastic were
+deleted (earlier-year units exist). The validated later-year twins (Bumblebee 2019, BlacKkKlansman 2020, Capernaum 2019, Burning 2021,
+Beirut 2019, Breaking In 2020, Border 2021, Bulbul Can Sing 2019, Champion 2019, Bigfoot 2019, Bhobishyoter Bhoot 2019) are all empty,
+so the 2018 units were kept; Balloon 2019, Bros 2022 and Cats 2019 are different films. The 2017 trailers, teasers and premieres of
+Black Panther, Chappaquiddick, Bodied, Chalo, Carbon, Batman Ninja, Batman: Gotham by Gaslight, Case Closed, Bleach, Bungo Stray Dogs,
+Chihayafuru and Cake keep their 2018 units. Two rows have NULL days: Bulbul Can Sing (MDC has no full release date) and Bhonsle (MDC's
+5 October date is the Busan screening). Days are counted to first releases found in sources where MDC differs or is missing, e.g.
+Boy Erased (2 November), Breaking In (11 May), Ben Is Back (7 December), Cam (16 November Netflix), Billionaire Boys Club (17 July
+VOD), Batman: Gotham by Gaslight (23 January), Batman Ninja (15 June Japan), Believer (22 May), C/o Kancharapalem (7 September), Bharat
+Ane Nenu (20 April), Chi La Sow (3 August), Bhaiaji Superhit (23 November), Carry On Jatta 2 (1 June), Banjara (7 December) and Cake
+(30 March). Most others are counted to the MDC earliest dates. Dates: all 77 rows are dated (64 `day`, 12 `week`, 1 `month`); none is
+negative. The largest values are Bodied's TIFF premiere (421 days), Bleach's first teaser (378) and Bungo Stray Dogs' first teaser
+(257). The number of spec rows (77) equals the number of DB rows for the session's units. None of the 37,200 validated units has
+`unknown` rows. All 500 units were inserted into `movie_marketing_tactics_validated`, which now has 37,200 rows.
+
+### Session 113 — 2026-12-04
+
+| Year | Movie | Result |
+|---|---|---|
+| 2018 | Christopher Robin / Crazy Rich Asians / Creed II / Deadpool 2 / Death Wish / Den of Thieves / Destination Wedding / Destroyer / Down a Dark Hall / Dead in a Week (Or Your Money Back) / Daphne & Velma / Cruise / City of Lies / Damo & Ivor: The Movie | teaser (6 Mar) / teaser (19 Apr) + trailer on 'Ellen' (23 Apr) / trailer (20 Jun) / 'No Good Deed' teaser with Logan (3 Mar 2017) / trailer (3 Aug 2017) / trailer (25 Oct 2017) / trailer (16 May) / trailer (17 Oct) / trailer (22 May) / trailer (23 Jun) / trailer (30 Mar), `unknown` → `english` / trailer (15 Aug) / trailer on Biggie's birthday (21 May, NULL days: release pulled) / Dublin IFF world premiere (2 Mar); `unknown` rows of Christopher Robin, Deadpool 2 and Den of Thieves dropped |
+| 2018 | Disobedience / Don't Worry, He Won't Get Far on Foot / Colette / Come Sunday / Dark River / Donnybrook / Downrange / Dark Money / Don't Leave Home / Clara / Daughters of the Sexual Revolution / Dead Pigs | TIFF (10 Sep 2017) / Sundance (19 Jan) + trailer (16 Jan) / Sundance (20 Jan) + trailer (12 Jul) / Sundance (21 Jan) / TIFF Platform (Sep 2017 → `month`) / TIFF Platform opener (7 Sep, NULL days) / TIFF Midnight Madness (10 Sep 2017) / Sundance (22 Jan) / SXSW (10 Mar) / TIFF Discovery (10 Sep) / SXSW (Sunday 11 Mar → `week`) / Sundance (19 Jan) |
+| 2018 | Climax / Cold War / Clergy / Custody / Claire's Camera / Close Enemies / Dogman / Daughter of Mine / Dilili in Paris / Donbass / Dovlatov / Crystal Swan / Core of the World / Dantza / Dear Son / Cities of Last Things / Draug / Dry Martina / Djon Africa / Cola de mono / De film van Dylan Haegens | Directors' Fortnight + trailer (13 May) / Cannes (10 May) / trailer (7 Aug) / Venice, last day of competition (~8 Sep 2017 → `week`) / Cannes (21 May 2017) / Venice (1 Sep) / trailer (12 Apr) + Cannes (16 May) / Berlinale (18 Feb) / Annecy opener (11 Jun) / Un Certain Regard opener (~9 May → `week`) / Berlinale (17 Feb) / Karlovy Vary (30 Jun) / Kinotavr (June → `month`) / San Sebastián (Sep → `month`) / Directors' Fortnight (Sunday 13 May → `week`) / TIFF Platform (8 Sep) / Screamfest (10 Oct, NULL days) / BAFICI (17 Apr) / IFFR (26 Jan) / Outfest (15 Jul) / trailer (1 Jul) |
+| 2018 | Code Blue: The Movie / Code Geass II - Transgression (+ "– Transgression") / Code Geass III - Glorification (+ "– Glorification") / Dragon Ball Super: Broly / Doraemon: Nobita's Treasure Island / Crayon Shin-chan: … Ramen Rebellion / Digimon Adventure tri. Part 6 / DTC –Yukemuri Junjo Hen– / Dark Figure of Crime / Dear Ex / Dead Pigs | teaser (26 Feb) + trailer (10 Apr) / teaser (Dec 2017 → `month`), `unknown` → `japanese` / teaser + TV ad (26 Mar), `unknown` → `japanese` / SDCC Hall H trailer (19 Jul) / first trailer (7 Jul 2017) + Gen Hoshino theme song (15 Jan) / teaser (1 Dec 2017) / teaser (11 Dec 2017) / first trailer (June → `month`) / press conference (~28 Aug → `week`) / Far East FF (22 Apr) / see above |
+| 2018 | Dhadak / Devadas / CoCo Kokila / Drama / Diwanji Moola Grand Prix (+ DiwanjiMoola Grand Prix) / Chumbak / Daas Dev / Dil Juunglee / Dassehra / Dohon (+ Dahan) | Mumbai trailer launch (11 Jun) / teaser (24 Aug) / 'Kalyana Vayasu' single (17 May) / teaser (30 Jun) / Diwali motion-poster teaser (19 Oct 2017) / teaser (28 Jun) + Akshay Kumar trailer launch (5 Jul) / trailer launch (15 Feb) / trailer (18 Jan) / trailer (1 Oct) / YouTube trailer (~20 Nov → `week`) |
+| 2018 | Dilan 1990 / Danur 2: Maddah / Cumali Ceber 2 / Deliha 2 / DZIDZIO First Time / Crossroads: One Two Jaga | trailer at XXI Kemang Village (13 Dec 2017) / gala premiere (22 Mar) / trailer (7 Jun) / first video (27 Dec 2017) / teaser (26 Apr) / Far East FF opening night (late Apr → `week`) |
+| 2018 | Detective Chinatown 2, Default, Door Lock, Detective K: Secret of the Living Dead, Diya, Dhwaja, Dandupalya 3, Churikatte, Daana Paani, Dakuaan Da Munda, Dry Day, Debi, Dil Mom Ka Diya, Diamantino, Demi-sœurs, Cosa fai a Capodanno?, Contromano, Cold Feet, Ditte & Louise, Diskonekt, Dream Man | web-searched, but no dated, sourced tactic was found (trailers known only from undated pages, premieres without a day) → no rows |
+| 2018 | Darkest Hour, Downsizing, Dragged Across Concrete | year rule: Darkest Hour and Downsizing have 2017 units; Dragged Across Concrete's validated 2019 unit already holds its Venice and trailer rows → deleted |
+| 2018 | Chor Nikal Ke Bhaaga, Deadpool 2: Super Duber Cut, Doctor Who: The Woman Who Fell to Earth, Doctor Who: Resolution, Dannemora Prison Break, Christmas TV films (Christmas with a Prince, Christmas at Graceland, …), Comedy Central Roast of Bruce Willis | wrong year (2023 Netflix film), home-video recut, TV episodes, a miniseries and TV films → deleted |
+| 2018 | all other units (about 380, e.g. concert films, stand-up and stage recordings, TV films and programmes, adult titles, Chinese web films such as the Detective Dee and Dragon Gate Posthouse series, and small Bhojpuri, Hindi, Bengali, Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati, Punjabi, Urdu, Nepali, Korean, Japanese, Turkish, Indonesian, Malay, Russian, Portuguese, Spanish, French, German, Italian and Danish releases with no trade coverage) | triaged from titles and MDC data, no individual search → deleted |
+
+Session 113 totals: the batch covered 2018 from `Chitkar` to `Duan You Goes Out` (500 units). The table went from 112,308 rows and
+37,058 units to 110,939 rows and 36,635 units. 1,454 old rows were deleted and 85 rows were written from sources, across 77 units; 423
+of the 500 units ended with no rows. About 100 units were web-searched one by one, in groups of five; the rest were triaged from their
+titles and MDC data and deleted without an individual search. All 500 units were applied in one transaction at the end, after a clean
+rollback dry run. Language fixes: the `unknown` rows of Christopher Robin, Deadpool 2 and Den of Thieves were dropped (same version as
+the known-language rows); Daphne & Velma's `unknown` rows were written under `english` and the two `unknown` Code Geass units under
+`japanese`; Darkest Hour's and Downsizing's `unknown` units were deleted under the year rule. Name variants: "Code Geass … – Transgression"
+/ "– Glorification", DiwanjiMoola Grand Prix and Dahan get the same rows as their main units. Year rule: Darkest Hour and Downsizing were
+deleted (2017 units exist); Dragged Across Concrete was deleted because its validated 2019 unit holds its rows. Cold War's and Destination
+Wedding's 2017 units and Diamantino's 2016 unit are unvalidated wrong-year copies, so the 2018 units keep the rows. The validated
+later-year twins of Dragon Ball Super: Broly (2019), Climax, Clara and Cold Feet are empty, so the 2018 units were kept. The 2017 trailers,
+teasers and premieres of Deadpool 2, Death Wish, Den of Thieves, Disobedience, Dark River, Downrange, Custody, Claire's Camera, Doraemon,
+Code Geass II, Crayon Shin-chan, Digimon tri. 6, Diwanji Moola Grand Prix, Dilan 1990 and Deliha 2 keep their 2018 units. Three rows have
+NULL days: City of Lies (its 7 Sep 2018 release was pulled and MDC's date is not a real release), Donnybrook and Draug (MDC's dates are the
+TIFF and Screamfest screenings). Days are counted to first releases found in sources where MDC differs or is missing, e.g. Christopher Robin
+(3 August US), Crazy Rich Asians (15 August), Colette (21 September), Come Sunday (13 April Netflix), Dead Pigs (25 January 2019 China),
+Cola de mono (4 April 2019 Chile), Djon Africa (17 August MUBI), Dark River (23 February UK) and Downrange (26 April Shudder). Most others are
+counted to the MDC earliest dates. Dates: all 85 rows are dated (71 `day`, 8 `week`, 6 `month`); none is negative. The largest values
+are Deadpool 2's first teaser (441 days), Dead Pigs' Sundance premiere (371) and Claire's Camera's Cannes premiere (290). The number of spec
+rows (85) equals the number of DB rows for the session's units. None of the 37,700 validated units has `unknown` rows. All 500 units were
+inserted into `movie_marketing_tactics_validated`, which now has 37,700 rows.
