@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2018 | Duan You Goes Out`
-- Units validated so far: 37,700 (of ~68,000)
+- Cursor (last fully validated unit): `2018 | Goodbye, My Bai!`
+- Units validated so far: 38,200 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -6141,3 +6141,38 @@ counted to the MDC earliest dates. Dates: all 85 rows are dated (71 `day`, 8 `we
 are Deadpool 2's first teaser (441 days), Dead Pigs' Sundance premiere (371) and Claire's Camera's Cannes premiere (290). The number of spec
 rows (85) equals the number of DB rows for the session's units. None of the 37,700 validated units has `unknown` rows. All 500 units were
 inserted into `movie_marketing_tactics_validated`, which now has 37,700 rows.
+
+### Session 114 — 2026-12-04
+
+| Year | Movie | Result |
+|---|---|---|
+| 2018 | Dumplin' / Early Man / Every Day / Extinction / Fifty Shades Freed / Game Night / God's Not Dead: A Light in Darkness / Forever My Girl / Game Over, Man! / Escape Plan 2: Hades / Final Score / Fantastic Beasts: The Crimes of Grindelwald | trailer (14 Nov) / teaser (16 Mar 2017) / trailer (15 Dec 2017) / Netflix trailer (11 Jul) / teaser (10 Sep 2017) / trailer (9 Nov 2017), `unknown` rows dropped / teaser with release date (19 Dec 2017) / full trailer (7 Nov 2017) / Netflix teaser (May 2017 → `month`) / first trailer (15 May), `unknown` rows dropped / first trailer (20 Jun) / teaser (Mar → `month`) + SDCC Hall H panel (21 Jul), `unknown` rows dropped |
+| 2018 | Eighth Grade / Fahrenheit 11/9 / First Man / First Reformed / Free Solo / Galveston / Generation Wealth / Duck Butter / Elizabeth Harvest / Five Fingers for Marseilles / Ghost Stories / Freak Show / Encounter | Sundance (19 Jan) + trailer (14 Mar) / trailer (9 Aug) + TIFF opener (6 Sep) / Venice opener (29 Aug), `unknown` rows dropped / Venice (31 Aug 2017) / Telluride (31 Aug) / SXSW (10 Mar) / Sundance opening night (18 Jan) / Tribeca (20 Apr) / SXSW Visions (~10 Mar → `week`) / TIFF Discovery (8 Sep 2017) / LFF (Oct 2017 → `month`) / Berlinale Generation (13 Feb 2017) / Other Worlds Austin (9 Dec) |
+| 2018 | Everybody Knows / Girl / El Angel / Euphoria / Fugue / Eva / Fortuna / Girls Always Happy / Errementari: The Blacksmith and the Devil / Entre dos aguas / El mundo es suyo / Dubček / Gogol. Viy | trailer (5 Apr) + Cannes opener (8 May) / Un Certain Regard (~12 May → `week`) / Un Certain Regard (11 May) / Un Certain Regard (~15 May → `week`) / Critics' Week (15 May) / Berlinale competition (17 Feb) / Berlinale Generation 14plus (18 Feb) / Berlinale Panorama (16 Feb, NULL days) / Sitges (Oct 2017 → `month`) / TIFF (Sep → `month`) / Málaga (Apr → `month`) / Slovak Film Week opener (Mar → `month`) / first trailer (10 Jan) |
+| 2018 | Dying to Survive / Flavors of Youth / Girls Always Happy / Europe Raiders / Golden Job / Golden Slumber / Gonjiam: Haunted Asylum / Exes Baggage / Godzilla: City on the Edge of Battle / Godzilla: The Planet Eater / Gintama 2: Rules are Made to Be Broken / FLCL Progressive / GARO: Fang of God / Gangoose / Every Day a Good Day | first trailer (12 Apr) / Netflix trailer (21 Jun) + Anime Expo premiere (6 Jul) / see above / trailer (~19 Jul → `week`) / trailer (~12 Aug → `week`) / main trailer (1 Feb) / teaser (~12 Feb → `week`) / first teaser (4 Aug) / trailer (19 Apr) / teaser (1 Aug) / first teaser (24 Apr) / theatrical-version video (11 Jul) / Tokyo IFF (31 Oct 2017) / teaser (18 Jul) / Busan (5 Oct) |
+| 2018 | Geetha Govindam / Goodachari / Gold (+ GOLD, "GOLD, Gold") / Fanney Khan / Genius (hindi) / Genius (tamil) / Ee.Ma.Yau. / Ee Nagaraniki Emaindi (+ "Ee Nagaraniki Emaindi?") / Farzand / Goli Soda 2 / Gali Guleiyan / Ghajinikanth / Golak Bugni Bank Te Batua / Ek Je Chhilo Raja | 'Inkem Inkem' single (7 Jun) + teaser (22 Jul) / teaser launch (4 Jul) / trailer (25 Jun), `unknown` unit → `hindi` / teaser (26 Jun) / trailer (24 Jul) / Suseenthiran film's trailer (~22 Oct → `week`) / preview screening (30 Nov 2017) / trailer (10 Jun) / teaser (20 Mar) / trailer (15 Feb) / Busan (Oct 2017 → `month`) / teaser (12 Jan) / trailer (late Mar → `week`) / trailer launch at the Bhawal Raja house (10 Sep) |
+| 2018 | Gatao 2: Rise of the King, Gayatri, Feng Shui, Ekvtime: Man of God, Eiffel... I'm in Love 2, Gogol. A Terrible Vengeance, Gangsta, Go-Go Sisters, Gol & Gincu Vol 2, Gaston Lagaffe, Ghostland, Future World, Echcharikkai (+ Echarikkai), Golden State, Full Metal Panic! Movie 2 and 3 | web-searched, but no dated, sourced pre-release tactic was found (undated teasers, trailers posted after release, or no coverage) → no rows |
+| 2018 | Everybody's Talking About Jamie, Fahrenheit 451 | stage show recording (the film is the validated 2021 unit, which holds its row) / HBO TV film → deleted |
+| 2018 | all other units (about 400, e.g. concert films, stand-up and stage recordings, TV films such as the Garage Sale Mysteries series, adult titles, Chinese web films, and small Bhojpuri, Hindi, Bengali, Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Korean, Japanese, Turkish, Indonesian, Russian, Portuguese, Spanish, Catalan, French, German, Italian, Czech and Danish releases with no trade coverage) | triaged from titles and MDC data, no individual search → deleted |
+
+Session 114 totals: the batch covered 2018 from `Dublin Oldschool` to `Goodbye, My Bai!` (500 units). The table went from 110,939 rows
+and 36,635 units to 109,660 rows and 36,203 units. 1,354 old rows were deleted and 75 rows were written from sources, across 68 units;
+432 of the 500 units ended with no rows. About 100 units were web-searched one by one, in groups of five; the rest were triaged from their
+titles and MDC data and deleted without an individual search. The 500 units were applied in one transaction after a clean rollback dry
+run; a second small transaction then copied Gold's row to the name variants GOLD and "GOLD, Gold" and Ee Nagaraniki Emaindi's row to
+"Ee Nagaraniki Emaindi?", as Session 113 did for its variants. Language fixes: the `unknown` rows of First Man, Game Night, Fantastic Beasts
+and Escape Plan 2 were dropped (same version as the known-language rows); "GOLD, Gold" was written under `hindi`. Genius holds two
+different films: the Hindi Anil Sharma film and the Tamil Suseenthiran film each get their own row. Twins checked: Encounter's validated 2021
+unit, Ghost Stories' validated 2020 unit (the Indian anthology), Gold's validated 2022 unit (the Prithviraj film) and Fortuna's 2020 unit are
+different films, so the 2018 units keep their rows. Everybody's Talking About Jamie's 2018 unit was deleted because the film is the validated
+2021 unit. First Man's 2017 unit is an unvalidated wrong-year copy, so the 2018 unit keeps the rows. The 2017 trailers, teasers and premieres
+of Early Man, Every Day, Fifty Shades Freed, Game Night, God's Not Dead, Forever My Girl, Game Over, Man!, First Reformed, Five Fingers for
+Marseilles, Ghost Stories, Freak Show, Errementari, GARO, Ee.Ma.Yau. and Gali Guleiyan keep their 2018 units. One row has NULL days: Girls
+Always Happy, because MDC's only date is its Berlinale screening. Days are counted to first releases found in sources where MDC differs or is
+missing, e.g. Generation Wealth (20 July, Amazon), Entre dos aguas (30 November Spain; MDC's 13 April is wrong), Fanney Khan (2 August UAE),
+Final Score (7 September UK), Five Fingers for Marseilles (6 April South Africa), El Angel (9 August Argentina), Fugue (7 December Poland),
+Encounter (1 October 2019 VOD) and Golden Job (20 September Hong Kong). Most others are counted to the MDC earliest dates. Dates: all 75 rows
+are dated (59 `day`, 8 `week`, 8 `month`); none is negative. The largest values are Gali Guleiyan's Busan premiere (341 days), Freak Show's
+Berlinale premiere (333) and Game Over, Man!'s Netflix teaser (326). The number of spec rows plus variant copies (75) equals the number of DB
+rows for the session's units. None of the 38,200 validated units has `unknown` rows. All 500 units were inserted into
+`movie_marketing_tactics_validated`, which now has 38,200 rows.
