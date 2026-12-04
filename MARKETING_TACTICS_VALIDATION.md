@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2018 | Aata Baas`
-- Units validated so far: 36,200 (of ~68,000)
+- Cursor (last fully validated unit): `2018 | Balaa`
+- Units validated so far: 36,700 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -6030,3 +6030,40 @@ Called Ahok (8 November) and 2.0 (29 November). Most others are counted to the M
 7 `week`); none is negative. The largest values are 2.0's Dubai audio launch (398 days), A Wrinkle in Time's D23 teaser (236) and A Moment
 in the Reeds' London premiere (162). The number of spec rows (48) equals the number of DB rows for the session's units. None of the 36,200
 validated units has `unknown` rows. All 500 units were inserted into `movie_marketing_tactics_validated`, which now has 36,200 rows.
+
+### Session 111 — 2026-12-04
+
+| Year | Movie | Result |
+|---|---|---|
+| 2018 | Avengers: Infinity War / Aquaman / Ant-Man and the Wasp / Annihilation / Alpha / Bad Times at the El Royale / Acrimony / Action Point / Adrift / All Is True / Accident Man / Bad Samaritan / Backstabbing for Beginners / Anon / Alex Strangelove / Apostle | first trailer (29 Nov 2017) / SDCC Hall H trailer (21 Jul) / first teaser (30 Jan) / first teaser (27 Sep 2017) / first trailer (19 Jul 2017) / first trailer (7 Jun) / first trailer (~19 Oct 2017 → `week`) / first trailer (21 Mar) / first official trailer (14 Mar) / first trailer (6 Dec) / first trailer (27 Nov 2017) / first trailer (~6 Feb → `week`) / A24 trailer (20 Mar, NULL days) / US Netflix trailer (19 Apr) / SFIFF (14 Apr) + trailer (9 May) / trailer (17 Sep) + Fantastic Fest (21 Sep); `unknown` rows of Avengers, Aquaman, Ant-Man, Annihilation, Alpha and Apostle dropped, Adrift's `bosnian`/`french` rows deleted |
+| 2018 | Arctic / Ash Is Purest White / Asako I & II / At War / Ayka / At Eternity's Gate / Amanda / American Animals / Assassination Nation / Arizona / Bad Reputation / And Breathe Normally / All About Nina / Alt-Right: Age of Rage / After the Screaming Stops / Anna and the Apocalypse / Await Further Instructions / Antrum / After My Death | Cannes Midnight (10 May) / Cannes (11 May) / Cannes (14 May) / Cannes (15 May) / Cannes (18 May, NULL days: MDC date predates it) / Venice (3 Sep) / Venice Orizzonti (31 Aug) / Sundance (19 Jan) / Sundance Midnight (21 Jan) / Sundance Midnight (20 Jan) / Sundance (22 Jan) / Sundance (22 Jan) / Tribeca (22 Apr) / SXSW (12 Mar) / BFI London (17 Oct) / Fantastic Fest (22 Sep 2017) / FrightFest European premiere (26 Aug) / Brooklyn Horror (14 Oct, NULL days) / Busan New Currents (19 Oct 2017) |
+| 2018 | Andhadhun / Aiyaary / Baaghi 2 / Badhaai Ho (+ name variant "Badhaai Ho, Badhaai ho", `unknown` → `hindi`) / Baazaar / Baa Baaa Black Sheep / Angrezi Mein Kehte Hain / Ani... Dr. Kashinath Ghanekar | trailer (1 Sep) / trailer (19 Dec 2017) / Mahalaxmi Racecourse trailer launch (21 Feb) / teaser (10 Sep) + trailer (11 Sep) / BSE trailer launch (~25 Sep → `week`) / teaser (5 Feb) + trailer (7 Feb) / trailer launch (27 Apr) / trailer launch (19 Oct) |
+| 2018 | Agnyaathavaasi (+ Agnathavasi - Prince in Exile) / Aravinda Sametha Veera Raghava (+ Aravindha Sametha, + "Aravindha Sametha, Aravindha Sametha Veera Raghava" `unknown` → `telugu`) / Antariksham 9000 KMPH (+ kmph) / Awe! / Aatagallu / Aithe 2.0 / Amar Akbar Anthony / Adanga Maru / Abhiyum Anuvum / Asuravadham / Abrahaminte Santhathikal (+ Abhrahaminte Santhathikal) / Aravindante Athidhikal | teaser (16 Dec 2017) / teaser (15 Aug) + Hyderabad pre-release event trailer (2 Oct) / AMB Cinemas trailer launch (9 Dec) / teaser (4 Jan) / trailer (30 Jun) / trailer by Talasani Srinivas Yadav (9 Mar), `hindi` rows deleted / 'pivot' video (24 Sep) / teaser (15 Aug) / trailer (23 Feb) / trailer (15 Mar) / PVR Lulu Kochi trailer launch (6 Jun) / teaser (31 Mar) + trailer (13 Apr) |
+| 2018 | Ashke / Allahyar and the Legend of Markhor / Azaadi / Along with the Gods: The Last 49 Days / Animal World / Arif V 216 / Asterix: The Secret of the Magic Potion / Amici come prima / Ana e Vitória / Anemone: Eureka Seven Hi-Evolution / After the Rain | trailer (26 Jul) / teaser (~13 Aug 2017 → `week`) + trailer (10 Jan), `odia` rows deleted / Nueplex Karachi trailer launch (27 Mar), `odia` rows deleted / teaser (~21 Jun → `week`) / Michael Douglas trailer (~8 Feb → `week`), `hindi` rows deleted / first trailer (18 Mar 2017) / M6 first trailer (13 Jul) / trailer (4 Dec) / trailer (~20 Jun → `week`) / teaser (19 Jul) / TOHO teaser (24 Jan) |
+| 2018 | Aschhe Abar Shabor, Achari America Yatra (two units), Afsar, Ayogya, Asih, Badang, Asphaltgorillas, Asura, Ankarajyathe Jimmanmar, Ammammagarillu, Ambi Ning Vayassaytho (two units), B Tech / B. Tech, Amma I Love You, Ami Neta Hobo, Ahare Mon, Agent Mr Chan, An Odyssey in Macau 2, An Elephant Sitting Still, An Evening with Beverly Luff Linn, Abhiyude Katha Anuvinteyum | web-searched, but no dated, sourced tactic was found (trailers known only from undated pages or URL dates, festival premieres without a day) → no rows |
+| 2018 | All the Money in the World, American Made, Animal Crackers, Anukta | year rule: 2017 units exist (first three), or the film's validated 2019 unit is its real release year (Anukta) → deleted |
+| 2018 | Attack on Titan Season 3, American Horror Story: Apocalypse, Baki, Attack on Titan: The Roar of Awakening | TV series and a TV-season compilation film → deleted |
+| 2018 | all other units (about 400, e.g. concert films (Aimer, Aqours, Animelo Summer Live, BABYMETAL, BAND-MAID, B'z, BTS, Alter Bridge, André Rieu, Amon Amarth, Ariana Grande, Apocalyptica), stand-up (Ali Wong, Ali Siddiq, Alban Ivanov, Anders Matthesen, Anne Roumanoff, Agustín Aristarán, Alexandre Barrette, Arango y Sanint), stage recordings (Akram Khan's Giselle, An American in Paris, An Ideal Husband, An Inspector Calls, Anna Karenina Musical), TV films and programmes, Korean adult titles, Japanese direct-to-video horror, and small Pakistani, Bangladeshi, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Punjabi, Gujarati, Bhojpuri, Nepali, Turkish, Indonesian, Malay, Filipino, Chinese, Spanish, Portuguese, French, German, Italian and Russian releases with no trade coverage) | triaged from titles and MDC data, no individual search → deleted |
+
+Session 111 totals: the batch covered 2018 from `Aatagadharaa Siva` to `Balaa` (500 units). The table went from 115,220 rows and
+37,924 units to 113,764 rows and 37,496 units. 1,538 old rows were deleted and 82 rows were written from sources, across 72 units;
+428 of the 500 units ended with no rows. About 100 units were web-searched one by one, in groups of five; the rest were triaged from
+their titles and MDC data and deleted without an individual search. All 500 units were applied in one transaction at the end, after a
+clean rollback dry run. Language fixes: the `unknown` rows of Avengers: Infinity War, Aquaman, Ant-Man and the Wasp, Annihilation,
+Alpha and Apostle were dropped (same version as the known-language rows); the two `unknown` name-variant units (Badhaai Ho, Aravindha
+Sametha) were written under `hindi` and `telugu`; Adrift's `bosnian`/`french`, Aithe 2.0's and Animal World's `hindi`, and the `odia`
+rows of Allahyar and Azaadi were deleted (no tactic was sourced for those languages). Name variants: Agnathavasi - Prince in Exile,
+Aravindha Sametha (two units), Antariksham 9000 kmph, Abhrahaminte Santhathikal and "Badhaai Ho, Badhaai ho" get the same rows as
+their main units. Year rule: All the Money in the World, American Made and Animal Crackers were deleted (2017 units exist); Anukta was
+deleted (its validated 2019 unit is the release year); the 2017 trailers, teasers and premieres of
+Avengers: Infinity War, Annihilation, Alpha, Acrimony, Accident Man, Aiyaary, Agnyaathavaasi, Allahyar, Arif V 216, Anna and the
+Apocalypse and After My Death keep their 2018 units. Three rows have NULL days: Ayka (MDC's 14 February date predates its Cannes
+premiere), Backstabbing for Beginners (MDC's 18 January date conflicts with the April releases in the sources) and Antrum (MDC's date is
+the festival screening; no 2018 release found). Days are counted to first releases found in sources where MDC differs or is missing,
+e.g. Apostle (12 October Netflix), Alex Strangelove (8 June Netflix), Anon (4 May Netflix), American Animals (1 June), Bad Reputation
+(28 September), Alt-Right: Age of Rage (17 August), After the Screaming Stops (9 November UK), Amanda (21 November), Asterix (5
+December), Amar Akbar Anthony (16 November), Aravinda Sametha (11 October) and Ani... Dr. Kashinath Ghanekar (8 November). Most others
+are counted to the MDC earliest dates. Dates: all 82 rows are dated (75 `day`, 7 `week`); none is negative. The largest values are
+Anna and the Apocalypse's Fantastic Fest premiere (434 days), Alpha's first trailer (394) and After My Death's Busan premiere (329).
+The number of spec rows (82) equals the number of DB rows for the session's units. None of the 36,700 validated units has `unknown`
+rows. All 500 units were inserted into `movie_marketing_tactics_validated`, which now has 36,700 rows.
