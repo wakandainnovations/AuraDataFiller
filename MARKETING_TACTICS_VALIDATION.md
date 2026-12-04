@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2019 | 囧探双雄`
-- Units validated so far: 35,700 (of ~68,000)
+- Cursor (last fully validated unit): `2018 | Aata Baas`
+- Units validated so far: 36,200 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -5998,3 +5998,35 @@ earliest dates. Dates: all 34 rows are dated (29 `day`, 4 `week`, 1 `month`); no
 Venice premiere (336 days), In This Corner (and Other Corners) of the World's March teaser (266) and Wounds' Sundance premiere (265). The number of
 spec rows (34) equals the number of DB rows for the session's units. None of the 35,700 validated units has `unknown` rows. All 500 units were
 inserted into `movie_marketing_tactics_validated`, which now has 35,700 rows.
+
+### Session 110 — 2026-12-04
+
+| Year | Movie | Result |
+|---|---|---|
+| 2018 | A Quiet Place / A Star Is Born / A Wrinkle in Time / A Simple Favor / 12 Strong / 22 July / 7 Days in Entebbe / A Private War / A-X-L / 211 | first trailer (16 Nov 2017) + SXSW opening night (9 Mar), `unknown` rows dropped / first trailer (6 Jun) + Venice (31 Aug), `unknown` rows dropped / D23 teaser (15 Jul 2017), `unknown` rows dropped / CinemaCon footage and trailer (~2 May → `week`) / first trailer (~19 Oct 2017 → `week`) / Venice competition (5 Sep), `unknown` rows dropped / first trailer (7 Dec 2017) + Berlinale (19 Feb), `unknown` rows dropped / first trailer (27 Aug) / trailer (~17 May → `week`) / trailer (23 Apr) |
+| 2018 | A Kid Like Jake / A Futile and Stupid Gesture / A Christmas Prince: The Royal Wedding / A Twelve-Year Night / 3 Faces / 3 Days in Quiberon / 303 / 303 Squadron / A Faithful Man / A Moment in the Reeds | Sundance (23 Jan) + trailer (13 Apr) / trailer (20 Dec 2017) + Sundance (24 Jan) / Netflix trailer (15 Nov) / Venice Orizzonti (~31 Aug → `week`), `unknown` rows dropped / Cannes competition (12 May) / Berlinale competition (19 Feb) / Berlinale Generation 14plus opener (16 Feb) / trailer (29 Jun) / TIFF (9 Sep) / BFI London (6 Oct 2017) |
+| 2018 | 2.0 (+ name variant 2) / 96 / 102 Not Out / 1921 / 3 Storeys / 5 Weddings / Aadhi / Aami Ashbo Phirey / Aapla Manus | Dubai audio launch (27 Oct 2017) under `tamil`, `hindi` and `telugu` (each language segment had its own host), teaser (13 Sep) + Chennai trailer launch (3 Nov) under `tamil`; the `2` unit gets the same `tamil` rows and its `portuguese` rows were deleted / album and trailer (24 Aug) / teaser (9 Feb) + trailer (28 Mar) / trailer (11 Dec 2017) / Mumbai chawl trailer launch (7 Feb) / first trailer (6 Jun) / teaser (8 Dec 2017) + trailer (21 Dec 2017) / trailer (12 Feb), `english` rows dropped / trailer launch with Ajay Devgn (~19 Jan → `week`) |
+| 2018 | 3 Bahadur: Rise of the Warriors / A Man Called Ahok / 50 First Kisses / 798Muoi | teaser (~29 Aug → `week`) + Karachi trailer launch (24 Oct), `odia` rows dropped / Jakarta trailer launch (6 Sep) / special teaser (16 Jan) / Tết trailer (~23 Jan → `week`) |
+| 2018 | A Fortunate Man, A Polar Year, 7 Billion Years Before the End of the World, 53 Wars, A Family Tour, A Cool Fish, A Better Tomorrow, A Prayer Before Dawn, #FriendButMarried, 100 Things, 4N1K 2, 10 Days Before the Wedding, A Woman With No Filter, 2 Hours from Paris, A Short History of a Few Bad Things, 6 Athiyayam, 24 Kisses, 60 Vayadhu Maaniram, Aaruthra, Aa Bb Kk, Aan Devathai, Aanakallan / Aanakkallan | web-searched, but no dated, sourced tactic was found (festival premieres without a day, trailers known only from undated pages or Far East Films post dates; A Prayer Before Dawn's Cannes date conflicts between 15 and 19 May 2017; 10 Days Before the Wedding's Aden premiere was its commercial release) → no rows |
+| 2018 | 12 Feet Deep / A Little Wisdom / A Gentleman / A Decent Man | year rule: 2017 or 2016 units of the same films exist → deleted |
+| 2019 | the last 215 units of 2019 (Chinese, Japanese and Korean titles from 在别处 to 후회): Deyunshe crosstalk shows (23 units), CCTV/Jiangsu/Zhejiang New Year galas and the PRC 70th anniversary gala, IZ*ONE, 家入レオ, 福山雅治 and other concerts, Japanese gravure videos and TV dramas (必殺仕事人2019, 孤独のグルメ special, 最上の命医 2019), 天気 / THE FIRST TAKE (a YouTube performance), Korean adult films, and small Chinese web and local films | triaged from titles and MDC data, no individual search → deleted |
+| 2018 | all other units (about 220, e.g. TV films (A Christmas in Royal Fashion, A Gingerbread Romance, A Very Nutty Christmas, 6-Headed Shark Attack, 9/11: Escape from the Towers), Oscar-nominated shorts packages, stage and concert recordings (20 000 lieues sous les mers, 1789 -Lovers of the Bastille-, A3! FIRST Blooming FESTIVAL, AKB48, ANGERME, 2CELLOS, AIDA), stand-up, and Spanish, Portuguese, French, German, Dutch, Turkish, Azerbaijani, Russian, Georgian, Greek, Arabic, Persian, Korean, Japanese, Chinese, Thai, Indonesian, Malay, Burmese, Nepali and small Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Punjabi, Gujarati and Hindi films with no trade coverage) | triaged from titles and MDC data, no individual search → deleted |
+
+Session 110 totals: the batch covered 2019 from `在别处` to `후회` and 2018 from `"CELEBRATION" tour 2018` to `Aata Baas` (500 units). The
+table went from 116,375 rows and 38,390 units to 115,220 rows and 37,924 units. 1,203 old rows were deleted and 48 rows were written from
+sources, across 34 units; 466 of the 500 units ended with no rows. About 60 units were web-searched one by one, in groups of five; the rest
+were triaged from their titles and MDC data and deleted without an individual search. All 500 units were applied in one transaction at the
+end, after a clean rollback dry run. Language fixes: the `unknown` rows of A Quiet Place, A Star Is Born, A Wrinkle in Time, 22 July, 7 Days
+in Entebbe and A Twelve-Year Night were dropped (same version as the known-language rows); Aami Ashbo Phirey's `english`, 3 Bahadur's `odia`
+and the `2` unit's `portuguese` rows were deleted (no tactic was sourced for those languages). Per-language rows: 2.0's Dubai audio launch had
+separate Tamil, Hindi and Telugu segments with their own hosts (RJ Balaji, Karan Johar, Rana Daggubati), so it has a row under each of the
+three languages; the teaser and trailer stay under `tamil` only, as no language-specific launch was sourced for the dubs. Name variant: the
+`2` unit (MDC: the same Tamil release on 29 November 2018) gets 2.0's `tamil` rows. Year rule: 12 Feet Deep, A Little Wisdom, A Gentleman
+and A Decent Man were deleted (earlier-year units exist); the 2017 trailers, teasers and premieres of A Quiet Place, A Wrinkle in Time, 12
+Strong, 7 Days in Entebbe, A Futile and Stupid Gesture, 1921, Aadhi, 2.0 and A Moment in the Reeds keep their 2018 units. No row has NULL
+days. Days are counted to first releases found in sources where MDC differs or is missing, e.g. A Private War (2 November), A-X-L (24
+August), A Futile and Stupid Gesture (26 January Netflix), A Christmas Prince: The Royal Wedding (30 November Netflix), 303 (19 July), A Man
+Called Ahok (8 November) and 2.0 (29 November). Most others are counted to the MDC earliest dates. Dates: all 48 rows are dated (41 `day`,
+7 `week`); none is negative. The largest values are 2.0's Dubai audio launch (398 days), A Wrinkle in Time's D23 teaser (236) and A Moment
+in the Reeds' London premiere (162). The number of spec rows (48) equals the number of DB rows for the session's units. None of the 36,200
+validated units has `unknown` rows. All 500 units were inserted into `movie_marketing_tactics_validated`, which now has 36,200 rows.
