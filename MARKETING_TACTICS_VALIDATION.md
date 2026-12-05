@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2018 | Nothing to Hide`
-- Units validated so far: 40,200 (of ~68,000)
+- Cursor (last fully validated unit): `2018 | Punasii päin`
+- Units validated so far: 40,700 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -6325,3 +6325,41 @@ Munafik 2 (30 August), Midnight Runner (4 October Switzerland), Murer (16 March)
 none is negative. The largest values are Mortal Engines' teaser (361 days), Nightmare Cinema's Fantasia premiere (344) and Nekrotronic's TIFF
 premiere (342). The number of spec rows (89) equals the number of DB rows for the session's units. None of the 40,200 validated units has
 `unknown` rows. All 500 units were inserted into `movie_marketing_tactics_validated`, which now has 40,200 rows.
+
+### Session 119 — 2026-12-05
+
+| Year | Movie | Result |
+|---|---|---|
+| 2018 | Ocean's Eight / On Chesil Beach / On the Basis of Sex / Once Upon a Deadpool / Operation Finale / Ophelia / Outlaw King / Overlord / Pacific Rim: Uprising / Paul, Apostle of Christ / Peppermint / Peter Rabbit / Peterloo / Proud Mary / Private Life / Piercing / Prospect / Possum / Pin Cushion / Outside In / Pearl / Profile / Occupation | teaser (18 Dec 2017) + trailer (19 Dec 2017), `unknown` rows dropped / TIFF (7 Sep 2017) / trailer (16 Jul) + AFI Fest opening (8 Nov) / trailer (Nov → `month`) / first trailer (5 Jun) / Sundance (22 Jan) / trailer (Aug → `month`) + TIFF opening night (6 Sep) / trailer (18 Jul) + Fantastic Fest (~20 Sep → `week`) / teaser (~20 Jul 2017 → `week`) + NYCC trailer (6 Oct 2017), `unknown` rows dropped / CBN teaser (15 Nov 2017) + trailer (~29 Jan → `week`) / teaser (30 May) + trailer (31 May) / first full trailer via People (21 Nov 2017) / trailer (~29 Jul → `week`) + Venice competition (~31 Aug → `week`) / BuzzFeed trailer (20 Jul 2017) / Sundance opening night (18 Jan) + trailer (~13 Sep → `week`) / Sundance (20 Jan) + trailer (19 Nov) / trailer (8 Mar) + SXSW (~10 Mar → `week`) / Edinburgh (25 Jun) + trailer (24 Aug) / Venice Critics' Week opener (31 Aug 2017) / TIFF (8 Sep 2017) + trailer (8 Feb) / Venice Days (1 Sep) / Berlinale Panorama (17 Feb) / trailer (10 May) |
+| 2018 | Okko's Inn / Penguin Highway / Pokémon the Movie: The Power of Us / Precure Super Stars! Movie + Pretty Cure Super Stars! / Pachamama / Operation Red Sea / Project Gutenberg / Psychokinesis / On Your Wedding Day / Petra / Pororoca | teaser (30 May) + Annecy competition (~11 Jun → `week`) / trailer (~1 Mar → `week`) + Fantasia (29 Jul) / Oha Suta teaser (11 Dec 2017) + title trailer (27 Feb) / trailer (~12 Jan → `week`), same row on both units (the `unknown` one written under `japanese`) / Annecy presentation (~14 Jun → `week`) / trailer (~16 Oct 2017 → `week`) / teaser (17 May) + second trailer (22 Aug) / trailer (16 Jan) / trailer (Jul → `month`) / Cannes Directors' Fortnight (10 May) / San Sebastián competition (~26 Sep 2017 → `week`) |
+| 2018 | October / Pad Man / Padmaavat / Paltan / Pari / Parmanu: The Story of Pokhran / Pataakha / Pihu | trailer (12 Mar) / trailer (15 Dec 2017) / trailer (9 Oct 2017), written under `hindi` only, `rajasthani` and `tamil` rows dropped / teaser (~7 Jul → `week`) + trailer (2 Aug) / teaser (9 Jan) + trailer (15 Feb) / trailer on the Pokhran anniversary (11 May) / Independence Day trailer (15 Aug) / trailer (24 Oct) |
+| 2018 | Odiyan / Officer / Padi Padi Leche Manasu / Pantham / Pariyerum Perumal / Padai Veeran / Poomaram / Panchavarnathatha | teaser (~6 Jul → `week`) + leaked-then-released trailer (10 Oct) / teaser (9 Apr) + trailer (12 May), written under `telugu`, `tamil` rows dropped / teaser (10 Oct) / teaser (~5 Jun) + trailer (~26 Jun), both `week` / trailer (4 Jun) + audio launch by Dhanush (9 Sep) / trailer (~29 Jan → `week`) / song "Kadavathoru Thoni" (13 May 2017) / trailer + first video song (2 Apr) |
+| 2018 | One Great Love / Parchi / Parwaaz Hai Junoon / Paskal / Polis Evo 2 / Poramon 2 | teaser (28 Oct) + trailer (14 Nov) / teaser (19 Sep 2017) + Karachi trailer launch (2 Dec 2017) / teaser (19 Apr) + trailer launch (6 Jul), `odia` rows dropped / teaser trailer (26 Jul) / teaser event (~4 Jun → `week`) / trailer at the Cannes Marché (12 May) |
+| 2018 | Peranbu, Oh Lucy!, Paddington 2, Omertà, Perfectos desconocidos | year rule: a validated 2019 Peranbu unit with rows, 2017 units for Oh Lucy! (Cannes 2017), Paddington 2 (released November 2017), Omerta (TIFF 2017) and Perfect Strangers (the Spanish film, released 1 December 2017) → 2018 units deleted |
+| 2018 | Oru Kuttanadan Blog, Oru Nalla Naal Paathu Solren, Orange, Overboard, Oru Kuprasidha Payyan, Patrick, Pulang, Planet Single 2, Pretham 2, Photo de famille, Painted Skin: The Double Mask | web-searched, but no dated, sourced tactic was found (undated trailers or teasers, or no coverage) → no rows |
+| 2018 | Paterno (HBO), PAW Patrol, PJ Masks, Peppa Pig, Playmobil and Peter Rabbit TV specials, Passagier 23 (TV film), One Piece: Episode of Skypiea (TV special), Peter Pan: The Quest for the Never Book (DTV), Oprah Winfrey Presents: Becoming Michelle Obama, Ohnsorg Theater recordings, PROGRESS Chapter 76, Pancakes & Piledrivers II, Pacquiao vs. Matthysse | TV specials, TV/DTV films, stage recordings, wrestling and boxing events → deleted |
+| 2018 | all other units (about 395, e.g. concert films such as ONE OK ROCK, Opeth, Pearl Jam, Paul McCartney, Primal Scream and Prophets of Rage recordings, stand-up specials such as Paul Rodriguez, Pete Holmes and Paul Panzer, Japanese stage plays, adult titles, Chinese web films such as the Oolong series, and small Bhojpuri, Hindi, Bengali, Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati, Punjabi, Odia, Urdu, Nepali, Tulu, Korean, Japanese, Turkish, Malay, Tagalog, Thai, Vietnamese, Polish, Czech, Romanian, Portuguese, Spanish, French, German, Italian, Dutch, Danish, Norwegian, Swedish and Afrikaans releases with no trade coverage) | triaged from titles and MDC data, no individual search → deleted |
+
+Session 119 totals: the batch covered 2018 from `Notte nuda` to `Punasii päin` (500 units). The table went from 103,983 rows and 34,485
+units to 102,555 rows and 34,042 units. 1,512 old rows were deleted and 84 rows were written from sources, across 57 units; 443 of the 500
+units ended with no rows. About 100 units were web-searched one by one, in groups of five; the rest were triaged from their titles and MDC
+data and deleted without an individual search. All 500 units were applied in one transaction, after a clean rollback dry run; the copied row
+for the `Pretty Cure Super Stars!` name variant was added right after. Language fixes: the `unknown` rows of Ocean's Eight and Pacific Rim:
+Uprising were dropped (same version as the `english` rows); the `unknown` unit "Pretty Cure Super Stars!" was written under `japanese`;
+Officer's `tamil` rows, Padmaavat's `rajasthani` and `tamil` rows and Parwaaz Hai Junoon's `odia` rows were dropped, since no source ties a
+tactic to those versions. Twins checked: Peranbu, Oh Lucy!, Paddington 2, Omertà and Perfectos desconocidos were deleted under the year rule
+(see table). Ophelia 2019 is an empty validated unit, so the 2018 unit (Sundance 2018) was kept. Patrick 2019, Pearl 2022 (Ti West),
+Ordinary People 2017 (Filipino), Outside In 2016, Point Blank 2019 and Pretham 2016 (the original) are different films. Pihu 2016 looks like a
+wrong-year copy of the 2018 film, which premiered at IFFI in November 2017: keep 2018, delete 2016 when reached. The 2017 premieres, teasers
+and trailers of On Chesil Beach, Outside In, Pin Cushion, Pororoca, Operation Red Sea, Pacific Rim: Uprising, Pad Man, Padmaavat, Parchi,
+Paul, Apostle of Christ, Peter Rabbit, Pokémon the Movie: The Power of Us, Poomaram, Proud Mary and Ocean's Eight keep their 2018 units.
+Four rows have NULL days: Profile (MDC's 17 February date is the Berlinale premiere itself), Pearl (Venice 2018; the 2019 French release
+wasn't sourced) and Possum's two rows (only the 2 November U.S. limited release was found, and the UK release came earlier, unsourced).
+Days are counted to first releases found in sources where MDC differs or is missing, e.g. On Chesil Beach (18 May; MDC has 19 January),
+Ophelia (28 June 2019 U.S.), Piercing (1 February 2019 U.S.), Pin Cushion (13 July UK; MDC has 26 January), Operation Finale (29 August),
+Outlaw King (9 November), Overlord (9 November), Project Gutenberg (4 October), Parwaaz Hai Junoon (22 August, Eid al-Adha), Prospect
+(2 November) and Pachamama (12 December). Most others are counted to the MDC earliest dates. Dates: all 84 rows are dated (61 `day`, 20
+`week`, 3 `month`); none is negative. The largest values are Ophelia's Sundance premiere (522 days), Piercing's Sundance premiere (377), Pin
+Cushion's Venice premiere (316) and Poomaram's song (306). The number of spec rows (83, plus the copied variant row) equals the number of DB
+rows for the session's units. None of the 40,700 validated units has `unknown` rows. All 500 units were inserted into
+`movie_marketing_tactics_validated`, which now has 40,700 rows.
