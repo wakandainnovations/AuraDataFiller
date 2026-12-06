@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2018 | Punasii päin`
-- Units validated so far: 40,700 (of ~68,000)
+- Cursor (last fully validated unit): `2018 | Sherlock Gnomes`
+- Units validated so far: 41,200 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -6363,3 +6363,44 @@ Outlaw King (9 November), Overlord (9 November), Project Gutenberg (4 October), 
 Cushion's Venice premiere (316) and Poomaram's song (306). The number of spec rows (83, plus the copied variant row) equals the number of DB
 rows for the session's units. None of the 40,700 validated units has `unknown` rows. All 500 units were inserted into
 `movie_marketing_tactics_validated`, which now has 40,700 rows.
+
+### Session 120 — 2026-12-06
+
+| Year | Movie | Result |
+|---|---|---|
+| 2018 | Puppet Master: The Littlest Reich / Puzzle / Quincy / RBG / Ralph Breaks the Internet / Rampage / Ready Player One / Red Joan / Red Sparrow / Replicas / Robin Hood / Robin Williams: Come Inside My Mind / Sadie / Samson / Searching / Second Act / Set It Up / Sgt. Stubby: An American Hero / Sherlock Gnomes / Ray & Liz / Redcon-1 | Overlook premiere (20 Apr) + trailer (~30 Jul → `week`) / Sundance (23 Jan) + trailer (19 Apr), `korean` and `unknown` rows dropped / trailer (6 Sep) + TIFF (9 Sep) / Sundance (21 Jan) + trailer (7 Mar) / D23 2017 footage (~14 Jul 2017 → `week`) + teaser (28 Feb), `unknown` rows dropped / first trailer (16 Nov 2017), `unknown` dropped / SDCC Hall H trailer (22 Jul 2017), `unknown` dropped / TIFF (7 Sep) / teaser (14 Sep 2017), `unknown` dropped / NYCC trailer (5 Oct 2017) / first teaser (~3 May → `week`) / Sundance (~20 Jan → `week`) + HBO trailer (8 Jun) / SXSW (10 Mar) / trailer (4 Jan) / Sundance as "Search" (21 Jan) + trailer (~11 May → `week`), `unknown` dropped / trailer (19 Jul) / trailer (15 May) / YouTube teaser (15 Jun 2017) + full trailer (26 Feb) / first trailer (7 Nov 2017), `unknown` dropped / Locarno competition (~5 Aug → `week`) / trailer (~9 Aug → `week`) |
+| 2018 | Raazi / Race 3 / Raid / Sanju / Satyameva Jayate / Saheb Biwi Aur Gangster 3 + "Saheb, Biwi Aur Gangster 3" / Savita Damodar Paranjpe / Rosogolla / Sajjan Singh Rangroot / Raduaa | teaser video (8 Apr) + trailer (10 Apr) / Mumbai trailer launch (15 May) / trailer (6 Feb) / teaser launch (24 Apr) + trailer (30 May) / Mumbai trailer launch (28 Jun) / trailer (30 Jun), same row on both units / teaser poster (17 Jul) + trailer launch (~25 Jul → `week`) / trailer (~10 Dec) + music launch (~14 Dec), both `week` / trailer (6 Feb) / trailer (Apr → `month`) |
+| 2018 | Pyaar Prema Kaadhal / Raja Ranguski / Saamy Square + Saamy² / Sandakozhi 2 / Sarkar / Seemaraja + Seema Raja / Seethakaathi + Seethakathi | audio launch with Ilaiyaraaja (29 Jul) / teaser (1 May) + trailer (11 Sep) / trailer (3 Jun) + audio launch (23 Jul), same rows on both units / trailer attached to Irumbu Thirai (11 May) + first single (20 Aug) / single "Simtaangaran" (19 Sep), audio launch (2 Oct), teaser (19 Oct) / first single (25 Jul) + Madurai audio and teaser launch (3 Aug; Wikipedia's 17 Aug contradicts contemporaneous reports) / single "Ayya" (15 Oct) + trailer (21 Nov) |
+| 2018 | RX 100 / Rajaratha / Raju Gadu / Rangasthalam + Rangasthalam 1985 / Saakshyam / Sammohanam / Savyasachi / Shailaja Reddy Alludu + Sailaja Reddy Alludu / Raju Kannada Medium / Queen / Ranam / Sexy Durga | trailer (~22 May → `week`) / Rana Daggubati's Telugu "Rajaratham" trailer (27 Dec 2017), written under `telugu` only, `kannada` rows dropped / Ugadi teaser (18 Mar) / teaser (24 Jan) + Vizag pre-release event with Chiranjeevi (18 Mar) / teaser (18 Apr) + trailer and audio (~7 Jul → `week`) / trailer by Krishna (31 May) / teaser (1 Oct) / teaser (1 Aug) + trailer (~31 Aug → `week`) / three Rajyotsava trailers (1 Nov 2017) / viral trailer (~13 Apr 2017 → `week`) / Mohanlal's Facebook trailer (~4 Sep → `week`), `tamil` rows dropped / Rotterdam Tiger Award (~3 Feb 2017 → `week`) |
+| 2018 | Rafiki / Retablo / River's Edge / Real Girl / Rainbow Days / Re:ZERO … Memory Snow / Rampant / Seven Years of Night / Shadow / Rojo / Roma / Quién te cantará / Sauvage / Redbad / Ruben Brandt, Collector / Red Cow / Several Conversations About a Very Tall Girl / Radiogram / Selfie / Rise: Ini Kalilah | Cannes Un Certain Regard (9 May) / Berlinale Generation 14plus (Feb → `month`) / Berlinale Panorama opening (15 Feb) / teaser (~12 Mar → `week`) / teaser (12 Dec 2017) + trailer (~14 Mar → `week`) / AnimeJapan stage event (25 Mar) / trailer (28 Aug) / US trailer (~20 Mar → `week`) / Venice (6 Sep), `malayalam` rows dropped / TIFF (Sep → `month`) + San Sebastián Silver Shells / Venice (30 Aug) / TIFF + San Sebastián (Sep → `month`) / Cannes Critics' Week (~13 May → `week`) / trailer (~4 Apr → `week`) / Locarno Piazza Grande (9 Aug) / Berlinale Generation (18 Feb) / Transilvania premiere (Jun → `month`) / Golden Rose, Varna (Oct 2017 → `month`) / trailer (~29 Sep 2017 → `week`) / trailer (Aug → `month`) |
+| 2018 | Roman J. Israel, Esq., Saint Judy | year rule: an unvalidated 2017 Roman J. Israel unit (November 2017 release) and a validated 2019 Saint Judy unit with rows → 2018 units (all `unknown` rows) deleted |
+| 2018 | Qismat, Raatchasan / Ratsasan, Racetime, Remi Nobody's Boy, Rajma Chawal, Sarkari Hi. Pra. Shale Kasaragodu (both units), Savarakathi, Sei, Rang Panjab, Ranjha Refugee, Republic Z, Sadko, Scandal Makers, Quý Cô Thừa Kế, Run! T High School Basketball Club, Raambo 2 / Raambo2, Rangula Ratnam | web-searched, but no dated, sourced tactic was found (undated trailers, release dates only, or no coverage) → no rows |
+| 2018 | Saint Young Men (2018 is a web drama series), Sense8 Finale Special, Ravenous (rows invented a poverty drama at Fantasia), Scorpion King: Book of Souls and Scooby-Doo titles (DTV), Robin Hood: The Rebellion (DTV), Rosamunde Pilcher and other German/Italian TV films, RSC Live and Royal Opera House Live stage relays, RiffTrax events, Royal Romance (wedding special) | TV/web series, DTV and TV films, stage relays and event screenings, or rows describing a different film → deleted |
+| 2018 | all other units (about 355, e.g. concert films such as SHINee, SEKAI NO OWARI, SKE48, Runrig, Rasmus Seebach and Sharon Cuneta recordings, stand-up specials such as Ricky Gervais: Humanity, Ron White, Russell Brand and Sarah Millican, Rizin and Sendai Girls events, adult titles, and small Bhojpuri, Hindi, Bengali, Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati, Punjabi, Odia/Urdu, Assamese, Nepali, Korean, Japanese, Chinese, Turkish, Malay, Indonesian, Tagalog, Thai, Vietnamese, Persian, Azerbaijani, Russian, Hungarian, Czech, Slovak, Portuguese, Spanish, French, German, Italian, Dutch, Danish and Finnish releases with no trade coverage) | triaged from titles and MDC data, no individual search → deleted |
+
+Session 120 totals: the batch covered 2018 from `Punjab Singh` to `Sherlock Gnomes` (500 units). The table went from 102,555 rows and
+34,042 units to 101,101 rows and 33,618 units. 1,558 old rows were deleted and 104 rows were written from sources, across 76 units; 424 of
+the 500 units ended with no rows. About 110 units were web-searched one by one, in groups of five; the rest were triaged from their titles
+and MDC data and deleted without an individual search. All 500 units were applied in one transaction, after a clean rollback dry run.
+Language fixes: the `unknown` rows of Puzzle, Ralph Breaks the Internet, Rampage, Ready Player One, Red Sparrow, Searching and Sherlock
+Gnomes were dropped (same version as the `english` rows); Puzzle's `korean`, Ranam's `tamil`, Shadow's `malayalam` and Rajaratha's
+`kannada` rows were dropped, since no dated source ties a tactic to those versions (Rajaratha's only dated tactic is the Telugu trailer).
+Name variants: Rangasthalam / Rangasthalam 1985, Saamy Square / Saamy², Seemaraja / Seema Raja, Seethakaathi / Seethakathi, Shailaja /
+Sailaja Reddy Alludu and the two Saheb Biwi Aur Gangster 3 units get the same rows. Twins checked: Roman J. Israel, Esq. and Saint Judy were
+deleted under the year rule (see table). Queen 2013/2014, Raid 2019/2023, Ranam 2006, Robin Hood 2010, Rojo 2019, Rosalie 2024, Samson
+2014/2017, Sarkar 2013, Satyameva Jayate 2019, Sauvage 2023, Scandal Makers 2023, Selfie 2015-2022 and Shadow 2013-2022 are different films
+or empty validated units, so the 2018 units were kept. Ravenous 2017 (Les Affamés, TIFF 2017, Netflix 2 March 2018) keeps its 2017 unit;
+the 2018 unit's rows described a different film and were deleted. Sexy Durga 2017 has unvalidated rows: the 2018 unit (Indian release
+year) keeps the Rotterdam 2017 row; check the 2017 unit against it when reached. The 2017 teasers, trailers, panels and premieres of Queen,
+Rajaratha, Ralph Breaks the Internet, Rampage, Ready Player One, Red Sparrow, Replicas, Raju Kannada Medium, Rainbow Days, Selfie, Sgt.
+Stubby, Sherlock Gnomes, Radiogram and Sexy Durga keep their 2018 units. Five rows have NULL days: Rajaratha (Telugu release date not
+sourced), Roma (the November 2018 theatrical date wasn't found in a source and MDC's 25 August is wrong), Ruben Brandt (MDC's 22 June
+predates the Locarno premiere), Red Cow (MDC's date is the Berlinale premiere itself) and Sexy Durga (Indian release not sourced). Days are
+counted to first releases found in sources where MDC differs or is missing, e.g. Ray & Liz (8 March 2019 UK), Red Joan (19 April 2019),
+Real Girl (14 September; MDC has 18 June), Robin Hood (21 November), Ralph Breaks the Internet (21 November), Quincy (21 September),
+Robin Williams: Come Inside My Mind (16 July, HBO), Rafiki (23 September Kenya), Radiogram (4 May Bulgaria), Redcon-1 (28 September UK),
+Raazi (11 May) and Rangasthalam (30 March). Most others are counted to the MDC earliest dates. Dates: all 104 rows are dated (74 `day`, 23
+`week`, 7 `month`); none is negative. The largest values are Ralph Breaks the Internet's D23 footage (495 days), Replicas' NYCC panel
+(385), Retablo's Berlinale premiere (321) and Sgt. Stubby's online teaser (302). The number of spec rows (104) equals the number of DB rows
+for the session's units. None of the 41,200 validated units has `unknown` rows. All 500 units were inserted into
+`movie_marketing_tactics_validated`, which now has 41,200 rows.
