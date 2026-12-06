@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2018 | Yo Raat Behoshi Yo Bata Behoshi`
-- Units validated so far: 42,700 (of ~68,000)
+- Cursor (last fully validated unit): `2018 | 直播风云`
+- Units validated so far: 43,200 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -6493,3 +6493,24 @@ Uncle 2019, U Turn 2019, Truth or Dare 2019, Wajood 2019 and Vijeta 2020 are emp
 Dare 2017, U Turn 2016 (the Kannada original), Us and Them 2017, Vice 2015/2017, Whitney 2015, Veera 2011/2013, Villain 2012/2013/2017,
 Unstoppable 2010/2013/2017 and Trust 2010 are different films. The 2017 trailers, premieres and audio launches of Winchester, Woman Walks
 Ahead, Village Rockstars, Wiro Sableng, Ultraman Geed, Women vs Men 2, Ye Re Ye Re Paisa and Yemaali keep their 2018 units.
+
+### Session 124 — 2026-12-06
+
+| Year | Movie | Result |
+|---|---|---|
+| 2018 | Yo-kai Watch: Forever Friends + Yo-kai Watch: Friends Forever / Yomeddine / You Were Never Really Here / Your Son / Yuli / Z-O-M-B-I-E-S / Zero / Zoe / Zoku Owarimonogatari / mid90s | first trailer (22 Jun), same row on both units, `unknown` → `japanese` / Cannes competition (9 May) + Oscar entry (~13 Sep → `week`) / French first trailer (~31 Aug 2017 → `week`), days to the 8 Nov 2017 French release, `unknown` → `english` / trailer (16 Oct) + Seminci opening film (20 Oct) / San Sebastián (23 Sep), days to 14 Dec Spanish release / Disney Channel trailer (5 Jan) / teaser (Jan → `month`) + Mumbai trailer launch on SRK's birthday (2 Nov); the `hungarian` rows (the same SRK film under a wrong language) dropped / Tribeca (21 Apr), days to 20 Jul Amazon release; the `german` rows (the same film) dropped / opening-day stage greetings (10 Nov, days 0) / trailer (24 Jul) + TIFF (Sep → `month`) |
+| 2018 | Ága / You Have the Night / Youngju / İstanbul Muhafızları: Ab-ı Hayat Çesmesi / Zenigata / You Shall Not Sleep | Berlinale closing film (22 Feb) / Venice Critics' Week (5 Sep), days NULL (MDC's 5 Sep is the premiere; no release date found) / Busan (Oct → `month`) / Kanyon gala premiere (3 Oct) / trailer (12 Apr) / teaser (Aug 2017 → `month`) + LatAm trailer (Dec 2017 → `month`) |
+| 2018 | Yowis Ben, Yucatán, Yung, Zakir Khan: Kaksha Gyarvi, ¡Asu Mare! 3, Çakallarla Dans 5, iPartment + 爱情公寓大电影, Zlatý podraz, Yours Lovingly, You Are the Apple of My Eye, Yêu Em Bất Chấp, Αιγαίο SOS, 新大头儿子和小头爸爸3：俄罗斯奇遇记, Yo, Monstruo | web-searched, but no dated, sourced tactic was found (undated trailers, an undated red-carpet premiere, or nothing at all) → no rows |
+| 2018 | all other units (about 465: 德云社 crosstalk shows, NTV Kvartirnik and МУЛЬТ в кино episodes, Japanese and Chinese concert recordings (fripSide, miwa, coldrain, ayumi hamasaki, Macross Δ, 张学友), New Year galas, Japanese gravure and adult titles, TV specials and dramas, Chinese web films, and small Russian, Arabic, Turkish, Greek, Latin American and Indian releases with no trade coverage) | triaged from titles and MDC data, no individual search → deleted |
+
+Session 124 totals: the batch covered 2018 from `Yo Soy` to `直播风云` (500 units), the end of 2018. The table went from 97,122
+rows and 32,327 units to 96,197 rows and 31,844 units. 947 old rows were deleted and 22 rows were written from sources, across 17
+units; 483 of the 500 units ended with no rows. About 35 units were web-searched one by one, in groups of five; the rest were triaged
+from their titles and MDC data and deleted without an individual search. All 500 units were applied in one transaction, after a clean
+rollback dry run. Dates: 15 `day`, 2 `week`, 5 `month`. No negative days (minimum 0: Zoku Owarimonogatari's opening-day stage
+greetings). One NULL days row: You Have the Night. Days are counted to MDC's earliest date for the unit, except Yuli (14 Dec),
+You Shall Not Sleep (11 Jan Uruguay/Argentina release) and You Were Never Really Here (8 Nov 2017 French release; the US release was
+6 Apr 2018). Twins checked: You Were Never Really Here has an unvalidated 2017 unit (same film, Cannes 2017 / French release 2017;
+check it when reached; the 2018 unit holds the rows). Zoe 2019 is an empty validated unit, so the 2018 unit was kept. Zero 2016
+(Tamil) and Yours Lovingly 2017 (Telugu) are different films. MDC's second `Yuli` row (a Peruvian action film) and `Zero` `hu` row
+are different films with the same title; their units' rows were about the Bollaín and Aanand L. Rai films.
