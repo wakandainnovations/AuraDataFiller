@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2018 | Touken Ranbu: The Musical -Musubi no Hibiki, Hajimari no Ne-`
-- Units validated so far: 42,200 (of ~68,000)
+- Cursor (last fully validated unit): `2018 | Yo Raat Behoshi Yo Bata Behoshi`
+- Units validated so far: 42,700 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -6466,3 +6466,30 @@ Journey of the Fakir and The Favorite have empty validated 2019+ units, so the 2
 2021, The Traitor 2019, The Nest 2020, The Rental 2020, Three Sisters, Time, The King 2019 and The Witch 2015 are different films. The
 2017 premieres and trailers of The Leisure Seeker, The Mercy, The Rider, The Wife, Thoroughbreds, Tik Tik Tik, Tholi Prema, The Strangers:
 Prey at Night, The Nutcracker and the Four Realms and Tomb Raider keep their 2018 units.
+
+### Session 123 — 2026-12-06
+
+| Year | Movie | Result |
+|---|---|---|
+| 2018 | TransMilitary / Transit / Tremors: A Cold Day in Hell / Truth or Dare / Tully / Uncle Drew / Under the Silver Lake / Unfriended: Dark Web / Unsane / Upgrade / Utøya: July 22 / Venom / Vice / Vox Lux / We the Animals / Welcome to Marwen / What They Had / Where Hands Touch / White Boy Rick / Whitney / Widows / Wild Nights with Emily / Wildlife / Wildling / Winchester / Woman Walks Ahead / Woman at War / Won't You Be My Neighbor? / Yardie / United Skates / Viper Club / Unga Astrid / Wackersdorf | SXSW (10 Mar), days NULL (Logo TV Nov 2018 vs Jan 2019 release) / Berlinale (17 Feb) + trailer (~20 Feb → `week`), days to 5 Apr German release / trailer (6 Feb) / trailer (3 Jan) / trailer (11 Jan) / trailer (14 Feb) / trailer (21 Mar) + Cannes (~15 May → `week`) / SXSW (10 Mar) + trailer (14 Jun) / trailer (29 Jan) + Berlinale (21 Feb), days to 23 Mar (MDC's 21 Feb is the premiere) / SXSW (10 Mar) + trailer (Apr → `month`) / Berlinale (19 Feb) / teaser (8 Feb) + CinemaCon trailer (Apr → `month`), `unknown` dropped / teaser + trailer (2-3 Oct) / teaser (~28 Aug → `week`) + Venice (~4 Sep → `week`), days to 7 Dec (MDC's 7 Sep is a festival date) / Sundance (Jan → `month`) + trailer (~28 Jun → `week`) / trailer (20 Jun) / Sundance (21 Jan) + trailer (23 Jul) / trailer (~1 Sep → `week`) + TIFF (9 Sep) / trailer (4 Jun) / trailer + Cannes (16 May) / trailer (4 Jun) / SXSW (11 Mar) + trailer (~8 Mar 2019 → `week`), days to 12 Apr 2019 release / Sundance (Jan → `month`) + trailer (23 May), days to 19 Oct / SXSW (10 Mar) + trailer (~17 Mar → `week`) / trailer (24 Oct 2017) / TIFF (Sep 2017 → `month`) + trailer (24 Apr), days to 31 May DirecTV, `unknown` dropped / Cannes Critics' Week (12 May) / Sundance (19 Jan) + trailer (20 Mar) / teaser + Berlinale Panorama (22 Feb) / Tribeca (19 Apr), days to 18 Feb 2019 HBO / TIFF + trailer (10 Sep) / Berlinale Special Gala (21 Feb), relabelled `danish` → `swedish` / Filmfest München (29 Jun) |
+| 2018 | Traffic Ramasamy / Tumbbad / U Turn / Uncle / Vada Chennai / Veere Di Wedding / Veerey Ki Wedding / Village Rockstars / Vishwaroopam 2 + Vishwaroopam II / W/O Ram / Veera Bhoga Vasantha Rayalu / Yamla Pagla Deewana Phir Se... + Yamla Pagla Deewana: Phir Se / Ye Re Ye Re Paisa / Yemaali / Vandi / Wajood | teaser (May → `month`) + trailer (14 Jun) / Venice Critics' Week opener (~29 Aug → `week`) + trailer (25 Sep) / Hyderabad trailer launch (~17 Aug → `week`), rows under `telugu` and `tamil` / teaser (11 Apr) + trailer (16 Apr) / teaser (28 Jul, Dhanush's birthday) / trailer (25 Apr) / trailer launch (1 Feb) / TIFF (9 Sep 2017) + Oscar entry (Sep → `month`), days to 28 Sep 2018 Indian release / trailers (11 Jun) by Shruti Haasan (`tamil`), Jr NTR (`telugu`) and Aamir Khan (`hindi`), same rows on both units, days to 10 Aug / title teaser (15 Jan) / trailer launch (16 Oct) / Mumbai trailer launch (10 Aug), same row on both units / trailer (~21 Dec 2017 → `week`) / trailer + audio at Suryan FM (15 Dec 2017) / trailer + audio launch (~8 Sep → `week`) / Karachi trailer launch (12 May), days to 16 Jun Eid release (MDC's 16 Aug is wrong) |
+| 2018 | Ultraman Geed the Movie / Usuzumizakura: Garo + Usuzumizakura: GARO / What a Wonderful Family! 3 / Wiro Sableng: 212 Warrior / Without Me / Women vs Men 2 | trailer (30 Nov 2017) + Shinjuku Piccadilly completion screening (21 Feb) / main trailer (11 Sep), same row on both units, `unknown` → `japanese` / teaser (15 Feb) + trailer (8 Mar) / teaser (28 Dec 2017) + LINE Today trailer (11 May) / trailer (10 Aug) / trailer (2 Nov 2017) |
+| 2018 | Uri: The Surgical Strike, Yatra, Yesterday | year rule: validated 2019 units with rows hold these films (Yesterday 2018 rows were about Danny Boyle's 2019 film) → 2018 units deleted |
+| 2018 | Une affaire de familles | invented rows for a non-existent French comedy (it is the French title of Shoplifters, whose 2018 unit holds the rows) → deleted |
+| 2018 | Traffik, Varathan, Vijetha, Veera, Vadhayiyaan Ji Vadhayiyaan, Victory 2, Utharavu Maharaja, Unstoppable, Us and Them, Yakiniku Dragon, Wendy 2, Volontaire, Vi Cá Tiền Truyện, Varasto 2, Ventilator, Trileçe, What Men Talk About 3 | web-searched, but no dated, sourced tactic was found (undated trailers, conflicting trailer dates, or posters only) → no rows |
+| 2018 | all other units (about 410, e.g. UFC and WWE cards, When Calls the Heart and Wolfsland TV films, Touken Ranbu stage relays, TrySail / UVERworld / Wagakki Band / VIXX / Wanna One / Volbeat / Yanni / U2 concert units, Trevor Noah / Vir Das / W. Kamau Bell / Whindersson Nunes stand-up specials, Uchu Sentai Kyuranger and Kyuranger vs. Space Squad, Turning Mecards, adult titles, and small Indian, Asian, European and Latin American releases with no trade coverage) | triaged from titles and MDC data, no individual search → deleted |
+
+Session 123 totals: the batch covered 2018 from `Touken Ranbu: The Musical -Tsuwamono Domo ga Yume no Ato-` to `Yo Raat Behoshi Yo Bata
+Behoshi` (500 units). The table went from 98,399 rows and 32,769 units to 97,122 rows and 32,327 units. 1,364 old rows were deleted and 87
+rows were written from sources, across 58 units; 442 of the 500 units ended with no rows. About 90 units were web-searched one by one, in
+groups of five; the rest were triaged from their titles and MDC data and deleted without an individual search. All 500 units were applied in
+one transaction, after a clean rollback dry run. Dates: 66 `day`, 14 `week`, 7 `month`. No negative days (minimum 5). One NULL days row:
+TransMilitary (Logo TV aired it in Nov 2018 with no day given, before the Jan 2019 release). Days are counted to MDC's earliest date for
+the unit, except Transit (5 Apr German release), Unsane (23 Mar), Vox Lux (7 Dec), Wildlife (19 Oct), Wild Nights with Emily (12 Apr 2019),
+Woman Walks Ahead (31 May DirecTV), United Skates (18 Feb 2019 HBO), Village Rockstars (28 Sep), Vishwaroopam 2/II (10 Aug), Whitney
+(6 Jul) and Wajood (16 Jun), where MDC's date is a premiere, wrong or missing. Twins checked: Village Rockstars has an unvalidated 2017
+unit (same film, TIFF 2017; check it when reached; the 2018 unit holds the rows). Vice 2019, Transit 2019, Upgrade 2020, Uncle Drew 2020,
+Uncle 2019, U Turn 2019, Truth or Dare 2019, Wajood 2019 and Vijeta 2020 are empty validated units, so the 2018 units were kept. Truth or
+Dare 2017, U Turn 2016 (the Kannada original), Us and Them 2017, Vice 2015/2017, Whitney 2015, Veera 2011/2013, Villain 2012/2013/2017,
+Unstoppable 2010/2013/2017 and Trust 2010 are different films. The 2017 trailers, premieres and audio launches of Winchester, Woman Walks
+Ahead, Village Rockstars, Wiro Sableng, Ultraman Geed, Women vs Men 2, Ye Re Ye Re Paisa and Yemaali keep their 2018 units.
