@@ -155,8 +155,8 @@ DO UPDATE SET tactic_details = EXCLUDED.tactic_details, tactic_date = EXCLUDED.t
 ## Current state
 
 - Phase: 1
-- Cursor (last fully validated unit): `2018 | The Devil and Father Amorth`
-- Units validated so far: 41,700 (of ~68,000)
+- Cursor (last fully validated unit): `2018 | Touken Ranbu: The Musical -Musubi no Hibiki, Hajimari no Ne-`
+- Units validated so far: 42,200 (of ~68,000)
 - Tactic dates: filled for the first 1,000 units (2026-10-24); every later session dates its own rows
 
 ## Prompt to start the next session
@@ -6439,3 +6439,30 @@ Squatters, Stray 2015, Striker 2010, Sultan 2016, System, Tag 2016, Target, Term
 and premieres of Sketch, Smallfoot, Sonu Ke Titu Ki Sweety, Spider-Verse, Spirou & Fantasio, Super Troopers 2, Sweet Country, Tagaru,
 Terrifier, Thaanaa Serndha Koottam, The 15:17 to Paris, The Captain, The Children Act, The Commuter, The Current War, Shock and Awe, Small
 Town Crime and Yamato 2202 Chapter 4 keep their 2018 units.
+
+### Session 122 — 2026-12-06
+
+| Year | Movie | Result |
+|---|---|---|
+| 2018 | The Equalizer 2 / The Favourite / The First Purge / The Front Runner / The Girl in the Spider's Web / The Grinch / The Guernsey Literary & Potato Peel Pie Society / The Happy Prince / The Happytime Murders / The Hate U Give / The House That Jack Built / The House with a Clock in Its Walls / The Hurricane Heist / The Kindergarten Teacher / The Kissing Booth / The Land of Steady Habits / The Leisure Seeker / The Little Stranger / The Man Who Killed Don Quixote / The Meg / The Mercy / The Miseducation of Cameron Post / The Mule / The Nightingale / The Nun / The Nutcracker and the Four Realms / The Old Man & the Gun / The Other Side of the Wind / The Possession of Hannah Grace / The Predator / The Princess Switch / The Rider / The Sisters Brothers / The Spy Who Dumped Me / The Strangers: Prey at Night / The Tale / The White Crow / The Wife / Thoroughbreds / Thunder Road / To All the Boys I've Loved Before / Tomb Raider | trailer (19 Apr) / trailer (9 Jul) + Venice (30 Aug) / teaser (~31 Jan → `week`) + trailer (6 Apr) / trailer (30 Aug) + Telluride (31 Aug) / trailer (7 Jun) / Olympics teaser (Feb → `month`) + trailer (8 Mar) / trailer (13 Feb) / Sundance (21 Jan) + UK trailer (19 Apr, −7 days after the 12 Apr Italian release) / red-band trailer (18 May) / BET Awards trailer (24 Jun) + TIFF (~7 Sep → `week`) / trailer + Cannes (14 May) / trailer (27 Mar) / trailer (~26 Jan → `week`) / Sundance (19 Jan) + trailer (9 Aug) / trailer (~1 May → `week`) / trailer (23 Aug) + TIFF (12 Sep, 0 days) / Venice (Sep 2017 → `month`) + trailer (~1 Oct 2017 → `week`) / trailer (11 Jun) / trailer (5 Apr) / trailer (10 Apr), `unknown` dropped / trailer (16 Nov 2017) / Sundance (Jan → `month`) + trailer (~10 Jul → `week`) / trailer (4 Oct) / Venice (6 Sep) / teaser (13 Jun), `unknown` dropped / teaser (19 Dec 2017) / trailer (6 Jun) + Telluride (31 Aug) / trailer (29 Aug) + Venice (~31 Aug → `week`) / trailer (15 Oct) / teaser (10 May) + trailer (26 Jun) / trailer (~7 Nov → `week`), days to 16 Nov Netflix (MDC's 25 Oct predates the trailer) / Cannes Directors' Fortnight (20 May 2017) + trailer (~15 Feb → `week`), `unknown` dropped / trailer (24 May) + Venice (~2 Sep → `week`) / teaser (21 Mar) + Ellen trailer (9 May) / teaser (16 Nov 2017) + trailer (5 Jan), `unknown` dropped / Sundance (20 Jan) + trailer (~10 Apr → `week`), days to 26 May HBO (MDC's 20 Jan is the premiere) / Telluride (31 Aug, 0 days) / TIFF (12 Sep 2017) + trailer (10 Apr) / Sundance (21 Jan 2017) + red-band teaser (Oct 2017 → `month`) + trailer (30 Nov 2017) / SXSW (12 Mar → `week`) / teaser (Jun → `month`) + trailer (26 Jul) / trailer (19 Sep 2017), `unknown` dropped |
+| 2018 | Thugs of Hindostan | trailer launch on Yash Chopra's birth anniversary (27 Sep) |
+| 2018 | The Villain (kannada) / Theevandi / Tholi Prema + Tholiprema / Thuppakki Munai / Tik Tik Tik | twin teasers (~28 Jun → `week`), days to 18 Oct (MDC's 31 May is wrong) / trailer (~24 Jun → `week`) / teaser (20 Dec 2017) + audio launch (20 Jan) + trailer (2 Feb), same rows on both units / Gautham Menon teaser (16 Sep) / trailer (24 Nov 2017) |
+| 2018 | The Drug King / The Emperor of Paris / The Fall of the American Empire / The Great Battle / The Guilty / The Heiresses / The Monkey King 3 / The Negotiation / The Night Comes for Us / The Photographer of Mauthausen / The Quake / The Seven Deadly Sins: Prisoners of the Sky / The Spy Gone North / The Tobacconist / The Travelling Cat Chronicles / The Wild Pear Tree / The Witch: Part 1. The Subversion / The Wolf House / The World Is Yours / Touch Me Not | teaser (~15 Nov → `week`) / Arras (3 Nov) / trailer (8 Mar) / trailer (~26 Jul → `week`) / Sundance (Jan → `month`) / Berlinale (16 Feb) / US trailer (11 Jan) / trailer (7 Aug) / Fantastic Fest (22 Sep) + trailer (10 Oct), days to 19 Oct Netflix (MDC's 5 Oct is the Sitges screening) / trailer (23 Aug) / trailer (Jul → `month`) / teaser (15 Feb) + trailer (13 Apr) / international trailer (~3 May → `week`) + Cannes Midnight (11 May) / Busan (Oct → `month`) / Fantasia (21 Jul) + trailer (~7 Sep → `week`) / Cannes (18 May) / trailer (~5 Jun → `week`) / Berlinale Forum (22 Feb) / Cannes Directors' Fortnight (~13 May → `week`) / Berlinale (Feb → `month`) |
+| 2018 | The Post, The Shape of Water, Three Billboards Outside Ebbing, Missouri, The Ritual, The Infiltrator, The Goa Run | year rule: `unknown`-only 2018 units of films with 2014-2017 units → deleted |
+| 2018 | The Extraordinary Journey of the Fakir, The Resistance Banker, The Hows of Us, The Professor, Theneechayum Peerangippadayum + Theneechayum Peerankippadayum, Thimiru Pudichavan | web-searched, but no dated, sourced tactic was found (the Fakir's only trailer is the 2019 Indian one; undated trailers otherwise) → no rows |
+| 2018 | The Favorite (MDC 26 Apr; not Lanthimos' The Favourite), The Witch (czech/khmer rows about other films), The Making of Annihilation, The Making of a Tomb Raider | wrong film or featurettes → deleted |
+| 2018 | all other units (about 410, e.g. The Domestics, The Little Comrade, The Night Eats the World, The Wind, The Vanishing of Sidney Hall, The Strange Ones, The Last Movie Star, The Titan, The Forgiven, Toba Tek Singh, The Price of Everything, The Girl Allergic to Wi-Fi, concert films, stage relays, stand-up specials, TV films, Wiggles titles, Touken Ranbu musicals, and small Indian, Asian, European and Latin American releases with no trade coverage) | triaged from titles and MDC data, no individual search → deleted |
+
+Session 122 totals: the batch covered 2018 from `The Devil's Doorway` to `Touken Ranbu: The Musical -Musubi no Hibiki, Hajimari no Ne-`
+(500 units). The table went from 99,713 rows and 33,200 units to 98,399 rows and 32,769 units. 1,414 old rows were deleted and 100 rows
+were written from sources, across 69 units; 431 of the 500 units ended with no rows. About 90 units were web-searched one by one, in groups
+of five; the rest were triaged from their titles and MDC data and deleted without an individual search. All 500 units were applied in one
+transaction, after a clean rollback dry run; The Night Comes for Us was then recounted to its 19 Oct Netflix release. Dates: 71 `day`,
+20 `week`, 9 `month`. No NULL days. One negative row: The Happy Prince UK trailer (19 Apr), 7 days after the 12 Apr Italian release.
+Days are counted to MDC's earliest date for the unit, except The Princess Switch (16 Nov Netflix), The Tale (26 May HBO), The Villain
+(18 Oct) and The Night Comes for Us (19 Oct Netflix), where MDC's date is a premiere or wrong. Twins checked: The Wife has an unvalidated
+2017 unit (check it when reached; the 2018 unit holds the rows). The Hate U Give, The Mule, The Old Man & the Gun, The Extraordinary
+Journey of the Fakir and The Favorite have empty validated 2019+ units, so the 2018 units were kept. The Forgiven 2021/2022, The Guilty
+2021, The Traitor 2019, The Nest 2020, The Rental 2020, Three Sisters, Time, The King 2019 and The Witch 2015 are different films. The
+2017 premieres and trailers of The Leisure Seeker, The Mercy, The Rider, The Wife, Thoroughbreds, Tik Tik Tik, Tholi Prema, The Strangers:
+Prey at Night, The Nutcracker and the Four Realms and Tomb Raider keep their 2018 units.
